@@ -1,8 +1,8 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
-import type { ContactFormData, ContactFormErrors } from "./types";
-import { contactFaq } from "./data";
-import { contactTopicOptions } from "./utils";
+import type { ContactFormData, ContactFormErrors } from "@/components/contact/types";
+import { contactFaq } from "@/components/contact/data";
+import { contactTopicOptions } from "@/components/contact/utils";
 
 const initialFormData: ContactFormData = {
   fullName: "",

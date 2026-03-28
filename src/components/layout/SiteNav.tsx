@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { navLinkClassName, navLinks } from "./utils";
+import { navLinkClassName, navLinks } from "@/components/layout/utils";
 
 export function SiteNav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

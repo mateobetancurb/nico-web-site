@@ -1,4 +1,4 @@
-import { WHATSAPP_PHONE_E164_DIGITS, WHATSAPP_PREFILL_MESSAGE } from "../../config/contact";
+import { WHATSAPP_PHONE_E164_DIGITS, WHATSAPP_PREFILL_MESSAGE } from "@/config/contact";
 
 function whatsappHref(): string {
   const base = `https://wa.me/${WHATSAPP_PHONE_E164_DIGITS}`;

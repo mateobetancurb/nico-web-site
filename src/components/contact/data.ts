@@ -1,4 +1,4 @@
-import type { ContactFaqSection } from "./types";
+import type { ContactFaqSection } from "@/components/contact/types";
 
 export const contactFaq: ContactFaqSection = {
   eyebrow: "Dudas habituales",
