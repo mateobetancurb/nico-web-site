@@ -7,7 +7,7 @@ export function HomeSpecializations() {
             Psicología organizacional
           </h2>
           <p className="font-body text-on-surface-variant">
-            Tres áreas de intervención para fortalecer cómo trabajáis juntos.
+            Tres áreas de intervención para fortalecer cómo trabajan en equipo.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">

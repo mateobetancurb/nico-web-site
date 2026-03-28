@@ -8,7 +8,7 @@ export function SiteFooter() {
           </div>
           <p className="font-sans text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400">
             Psicología organizacional para empresas y equipos: diagnóstico, intervención y
-            acompañamiento basado en evidencia en el ámbito laboral.
+            acompañamiento basado en la evidencia en el ámbito laboral.
           </p>
         </div>
         <div className="space-y-4">
@@ -26,7 +26,7 @@ export function SiteFooter() {
               className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
               href="#"
             >
-              Términos del servicio
+              Términos y condiciones
             </a>
             <a
               className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"

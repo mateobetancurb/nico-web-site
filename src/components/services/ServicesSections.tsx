@@ -44,7 +44,7 @@ export function ServicesSections() {
               </h3>
               <p className="mb-8 leading-relaxed text-on-surface-variant">
                 Entrevistas, grupos focales y, cuando encaja, encuestas para mapear clima, alineación
-                y puntos de fricción. Entregáis un informe con hallazgos priorizados y líneas de
+                y puntos de fricción. Recibes un informe con hallazgos priorizados y líneas de
                 acción negociadas con dirección.
               </p>
               <div className="mb-10 space-y-6">
@@ -61,7 +61,7 @@ export function ServicesSections() {
                 <div className="flex gap-4">
                   <div className="h-10 w-1 bg-tertiary-container" />
                   <div>
-                    <h4 className="font-bold text-on-surface">Qué recibís</h4>
+                    <h4 className="font-bold text-on-surface">Qué recibes</h4>
                     <p className="text-sm text-on-surface-variant">
                       Síntesis ejecutiva, conclusiones y propuesta de intervenciones (talleres,
                       seguimiento, políticas) acordes al presupuesto y calendario.
@@ -95,7 +95,7 @@ export function ServicesSections() {
                 <p className="mb-8 leading-relaxed text-on-surface-variant">
                   Sesiones presenciales u online para mejorar comunicación, feedback, resolución de
                   conflictos o alineación tras fusiones y reestructuraciones. Cada diseño parte de
-                  vuestros objetivos y del diagnóstico previo cuando existe.
+                  tus objetivos y del diagnóstico previo cuando existe.
                 </p>
                 <div className="mb-8 rounded-xl border border-outline-variant/10 bg-surface-container-lowest p-8 shadow-sm">
                   <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -148,7 +148,7 @@ export function ServicesSections() {
             </h3>
             <p className="mx-auto max-w-xl text-on-surface-variant italic">
               Refuerzo de capacidades directivas y cuidado de la salud mental en el trabajo, en
-              coherencia con la normativa y la cultura de vuestra empresa.
+              coherencia con la normativa y la cultura de tu empresa.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -244,10 +244,10 @@ export function ServicesSections() {
           <div className="relative overflow-hidden rounded-xl bg-tertiary-container p-16">
             <div className="relative z-10">
               <h3 className="mb-6 font-headline text-4xl text-on-tertiary-container">
-                ¿No sabéis por dónde empezar?
+                ¿No sabes por dónde empezar?
               </h3>
               <p className="mb-10 text-lg text-on-tertiary-fixed-variant">
-                Una llamada exploratoria gratuita de unos minutos ayuda a encajar tipo de servicio,
+                Una llamada exploratoria gratuita de unos minutos ayuda a definir el tipo de servicio,
                 alcance y siguientes pasos.
               </p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">

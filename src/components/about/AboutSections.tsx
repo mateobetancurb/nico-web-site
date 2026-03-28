@@ -130,11 +130,11 @@ export function AboutSections() {
         <section className="mx-auto max-w-5xl px-8">
           <div className="rounded-xl bg-primary p-12 text-center text-on-primary">
             <h3 className="mb-6 font-serif text-3xl font-bold md:text-4xl">
-              ¿Vuestra organización necesita una mirada externa?
+              ¿Tu organización necesita una mirada externa?
             </h3>
             <p className="mx-auto mb-10 max-w-2xl text-on-primary/80">
               Ofrezco una primera reunión o llamada exploratoria breve para alinear expectativas y
-              ver si puedo acompañaros en lo que buscáis.
+              ver si puedo acompañarte en lo que buscas.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
               <a

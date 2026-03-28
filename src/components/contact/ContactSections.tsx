@@ -8,12 +8,12 @@ export function ContactSections() {
         <section className="mb-20">
           <div className="max-w-3xl">
             <h2 className="mb-6 font-headline text-5xl leading-tight font-bold tracking-tight text-on-surface md:text-6xl">
-              Hablemos de <span className="text-primary italic">vuestra organización</span>.
+              Hablemos de <span className="text-primary italic">tu organización</span>.
             </h2>
             <p className="max-w-2xl text-lg leading-relaxed text-on-surface-variant">
-              Si representáis a una empresa, a RR. HH. o a un equipo con necesidad de apoyo
-              psicológico-organizacional, escribidme. También atiendo consultas de profesionales que
-              buscan orientación sobre intervención en su contexto laboral.
+              Si representas a una empresa, a RR. HH. o a un equipo con necesidad de apoyo
+              psicológico-organizacional, escríbeme. También atiendo consultas de colegas que
+              buscan orientación sobre intervención en el trabajo.
             </p>
           </div>
         </section>
@@ -115,7 +115,7 @@ export function ContactSections() {
                   Contacto directo
                 </h3>
                 <p className="text-sm text-on-surface-variant">
-                  Sustituye estos datos por tu correo, teléfono y ubicación reales.
+                  Reemplaza estos datos por tu correo, teléfono y ubicación reales.
                 </p>
                 <div className="space-y-6">
                   <div className="flex items-start gap-5">
@@ -179,7 +179,7 @@ export function ContactSections() {
                 Nota sobre confidencialidad
               </h4>
               <p className="text-sm leading-relaxed text-on-tertiary-container">
-                Las comunicaciones por este formulario van cifradas. En proyectos con empresas, los
+                Las comunicaciones enviadas por este formulario están cifradas. En proyectos con empresas, los
                 informes agregados protegen la identidad individual; los datos sensibles se tratan
                 según acuerdo de confidencialidad y normativa aplicable.
               </p>
@@ -200,9 +200,9 @@ export function ContactSections() {
                 ¿Qué ocurre en el primer contacto?
               </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Es una conversación exploratoria: entiendo contexto, interlocutores y objetivos,
-                respondo a dudas sobre metodología y plazos, y valoramos si tiene sentido una
-                propuesta formal.
+                Es una conversación exploratoria: entiendo tu contexto, quiénes intervienen y qué
+                buscas, respondo tus dudas sobre metodología y plazos, y vemos juntos si te conviene
+                una propuesta formal.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
@@ -212,7 +212,7 @@ export function ContactSections() {
               <p className="leading-relaxed text-on-surface-variant">
                 Depende del diseño: los talleres suelen ir de mediodía a jornada completa; el
                 acompañamiento a equipos o liderazgo se acuerda en bloques recurrentes (p. ej.
-                quincenales). Lo concretamos en la propuesta.
+                quincenales). Lo concretamos contigo en la propuesta.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
@@ -221,8 +221,8 @@ export function ContactSections() {
               </h4>
               <p className="leading-relaxed text-on-surface-variant">
                 Trabajo con presupuestos cerrados por proyecto o honorarios por jornada, según
-                alcance. Las empresas reciben documentación adecuada para su contabilidad; los
-                detalles se acuerdan por escrito antes de iniciar.
+                alcance. Te entrego documentación adecuada para la contabilidad de la empresa; los
+                detalles los acordamos por escrito antes de iniciar.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">

@@ -8,8 +8,8 @@ export function HomeCta() {
             ¿Quieres dar un paso concreto en cultura y equipos?
           </h2>
           <p className="mx-auto mb-12 max-w-xl font-body text-lg text-on-primary/80">
-            Una primera conversación sirve para entender contexto, prioridades y encaje. Sin
-            compromiso.
+            Una primera conversación sirve para entender el contexto, las prioridades y si hay
+            compatibilidad. Sin compromiso.
           </p>
           <a
             href="#contact"
