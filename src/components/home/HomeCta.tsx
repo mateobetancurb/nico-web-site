@@ -8,7 +8,8 @@ export function HomeCta() {
             Ready to begin your editorial journey of self-discovery?
           </h2>
           <p className="mx-auto mb-12 max-w-xl font-body text-lg text-on-primary/80">
-            Your first consultation is a moment of clarity. Let&apos;s explore the possibilities together.
+            Your first consultation is a moment of clarity. Let&apos;s explore the possibilities
+            together.
           </p>
           <a
             href="#contact"

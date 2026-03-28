@@ -23,10 +23,10 @@ export function AboutSections() {
                 <span className="text-primary italic">Inner Resilience</span>
               </h2>
               <p className="mb-8 max-w-xl text-lg leading-relaxed text-on-surface-variant">
-                I am Dr. Elena Thorne, a licensed clinical psychologist dedicated to helping individuals
-                navigate the complexities of the human experience. My practice is built on the belief that
-                therapy is not just about fixing what is broken, but about discovering the innate strength and
-                editorial voice within your own life story.
+                I am Dr. Elena Thorne, a licensed clinical psychologist dedicated to helping
+                individuals navigate the complexities of the human experience. My practice is built
+                on the belief that therapy is not just about fixing what is broken, but about
+                discovering the innate strength and editorial voice within your own life story.
               </p>
               <div className="flex items-center gap-4 text-primary">
                 <span
@@ -49,8 +49,8 @@ export function AboutSections() {
               <div className="h-16 w-px bg-primary/30" />
             </div>
             <blockquote className="mb-8 font-serif text-3xl leading-snug text-primary italic md:text-4xl">
-              &ldquo;Healing is not the absence of the storm, but the discovery of a quiet center that remains
-              unshaken while the winds blow.&rdquo;
+              &ldquo;Healing is not the absence of the storm, but the discovery of a quiet center
+              that remains unshaken while the winds blow.&rdquo;
             </blockquote>
             <cite className="font-label text-sm tracking-widest text-on-surface-variant uppercase not-italic">
               — Dr. Elena Thorne
@@ -61,24 +61,31 @@ export function AboutSections() {
         <section className="mb-24 lg:mb-32">
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             <div className="rounded-xl border border-outline-variant/10 bg-surface-container-lowest p-12 shadow-sm lg:col-span-2">
-              <h3 className="mb-6 font-serif text-3xl font-bold text-on-surface">The Editorial Approach</h3>
+              <h3 className="mb-6 font-serif text-3xl font-bold text-on-surface">
+                The Editorial Approach
+              </h3>
               <div className="space-y-6 leading-relaxed text-on-surface-variant">
                 <p>
-                  In our sessions, we treat your experiences as a narrative that we edit together. We look at
-                  the chapters written by trauma, the footnotes of self-doubt, and the overarching themes of
-                  your relationships.
+                  In our sessions, we treat your experiences as a narrative that we edit together.
+                  We look at the chapters written by trauma, the footnotes of self-doubt, and the
+                  overarching themes of your relationships.
                 </p>
                 <p>
-                  My methodology integrates Cognitive Behavioral Therapy (CBT) with Psychodynamic principles,
-                  creating a hybrid space that addresses both immediate symptom relief and deep-seated
-                  origins. We don&apos;t just solve problems; we refine your perspective.
+                  My methodology integrates Cognitive Behavioral Therapy (CBT) with Psychodynamic
+                  principles, creating a hybrid space that addresses both immediate symptom relief
+                  and deep-seated origins. We don&apos;t just solve problems; we refine your
+                  perspective.
                 </p>
               </div>
             </div>
             <div className="flex flex-col justify-between rounded-xl bg-secondary-container p-10">
               <div>
-                <span className="material-symbols-outlined mb-6 text-4xl text-secondary">school</span>
-                <h3 className="mb-4 font-serif text-xl font-bold text-on-secondary-container">Education</h3>
+                <span className="material-symbols-outlined mb-6 text-4xl text-secondary">
+                  school
+                </span>
+                <h3 className="mb-4 font-serif text-xl font-bold text-on-secondary-container">
+                  Education
+                </h3>
                 <ul className="space-y-3 text-sm font-medium text-on-secondary-container/80">
                   <li>Post-Doctoral Fellowship, Stanford</li>
                   <li>PhD Clinical Psychology, Yale</li>
@@ -111,8 +118,8 @@ export function AboutSections() {
                 <div className="max-w-md rounded-lg bg-white/90 p-8">
                   <h3 className="mb-2 font-serif text-xl font-bold">Reflective Space</h3>
                   <p className="text-sm text-on-surface-variant">
-                    Our environment is designed to be a sanctuary for thought, free from the clinical sterile
-                    feel of traditional medical offices.
+                    Our environment is designed to be a sanctuary for thought, free from the
+                    clinical sterile feel of traditional medical offices.
                   </p>
                 </div>
               </div>
@@ -126,8 +133,8 @@ export function AboutSections() {
               Ready to begin your new chapter?
             </h3>
             <p className="mx-auto mb-10 max-w-2xl text-on-primary/80">
-              I offer a complimentary 15-minute consultation to ensure we are a good fit for your therapeutic
-              journey.
+              I offer a complimentary 15-minute consultation to ensure we are a good fit for your
+              therapeutic journey.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
               <a

@@ -11,8 +11,8 @@ export function ServicesSections() {
             <span className="italic">Internal Landscape</span>
           </h2>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-on-surface-variant">
-            Therapeutic interventions designed as a sanctuary for thought. We offer clinical expertise
-            delivered through an editorial lens of compassion and clarity.
+            Therapeutic interventions designed as a sanctuary for thought. We offer clinical
+            expertise delivered through an editorial lens of compassion and clarity.
           </p>
         </header>
 
@@ -27,7 +27,9 @@ export function ServicesSections() {
                 />
               </div>
               <div className="absolute -right-12 -bottom-12 z-10 hidden h-64 w-64 rounded-xl bg-secondary-container p-8 shadow-lg lg:block">
-                <span className="material-symbols-outlined mb-4 text-4xl text-secondary">self_improvement</span>
+                <span className="material-symbols-outlined mb-4 text-4xl text-secondary">
+                  self_improvement
+                </span>
                 <p className="font-headline text-xl text-on-secondary-container italic">
                   A space for singular focus and personal reclamation.
                 </p>
@@ -39,8 +41,8 @@ export function ServicesSections() {
               </span>
               <h3 className="mb-6 font-headline text-4xl text-on-surface">Individual Therapy</h3>
               <p className="mb-8 leading-relaxed text-on-surface-variant">
-                One-on-one sessions tailored to navigate the complexities of your unique narrative. We focus
-                on depression, anxiety, and the quiet weight of life&apos;s transitions.
+                One-on-one sessions tailored to navigate the complexities of your unique narrative.
+                We focus on depression, anxiety, and the quiet weight of life&apos;s transitions.
               </p>
               <div className="mb-10 space-y-6">
                 <div className="flex gap-4">
@@ -57,8 +59,8 @@ export function ServicesSections() {
                   <div>
                     <h4 className="font-bold text-on-surface">What to expect</h4>
                     <p className="text-sm text-on-surface-variant">
-                      Weekly 50-minute sessions focused on evidence-based exploration and practical coping
-                      tools.
+                      Weekly 50-minute sessions focused on evidence-based exploration and practical
+                      coping tools.
                     </p>
                   </div>
                 </div>
@@ -85,8 +87,8 @@ export function ServicesSections() {
                 </span>
                 <h3 className="mb-6 font-headline text-4xl text-on-surface">Couples Therapy</h3>
                 <p className="mb-8 leading-relaxed text-on-surface-variant">
-                  Restoring the bridge of communication. We help partners deconstruct patterns of conflict to
-                  build a new foundation of intimacy and mutual respect.
+                  Restoring the bridge of communication. We help partners deconstruct patterns of
+                  conflict to build a new foundation of intimacy and mutual respect.
                 </p>
                 <div className="mb-8 rounded-xl border border-outline-variant/10 bg-surface-container-lowest p-8 shadow-sm">
                   <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -142,11 +144,13 @@ export function ServicesSections() {
               <div>
                 <div className="mb-12 flex items-start justify-between">
                   <h4 className="font-headline text-3xl text-primary">The Resilience Circle</h4>
-                  <span className="material-symbols-outlined text-4xl text-tertiary-dim">groups</span>
+                  <span className="material-symbols-outlined text-4xl text-tertiary-dim">
+                    groups
+                  </span>
                 </div>
                 <p className="mb-8 max-w-md text-on-surface-variant">
-                  A weekly gathering for those navigating grief and loss. Find solace in the shared vocabulary
-                  of healing among peers who understand the weight of your journey.
+                  A weekly gathering for those navigating grief and loss. Find solace in the shared
+                  vocabulary of healing among peers who understand the weight of your journey.
                 </p>
               </div>
               <div className="mt-auto flex items-center justify-between">
@@ -165,8 +169,8 @@ export function ServicesSections() {
               <span className="material-symbols-outlined mb-6">mindfulness</span>
               <h4 className="mb-4 font-headline text-2xl">Mindful Presence</h4>
               <p className="mb-8 text-sm leading-relaxed text-primary-fixed-dim">
-                An 8-week intensive focusing on grounding techniques for chronic anxiety and sensory processing
-                challenges.
+                An 8-week intensive focusing on grounding techniques for chronic anxiety and sensory
+                processing challenges.
               </p>
               <button
                 type="button"
@@ -205,8 +209,8 @@ export function ServicesSections() {
               <div>
                 <h4 className="mb-2 font-headline text-2xl text-on-surface">Corporate Wellness</h4>
                 <p className="mb-4 text-sm text-on-surface-variant">
-                  Bespoke mental health workshops for editorial and creative teams. Addressing burnout and the
-                  unique pressures of the creative industry.
+                  Bespoke mental health workshops for editorial and creative teams. Addressing
+                  burnout and the unique pressures of the creative industry.
                 </p>
                 <a
                   href="#contact"
@@ -226,7 +230,8 @@ export function ServicesSections() {
                 Unsure where to begin?
               </h3>
               <p className="mb-10 text-lg text-on-tertiary-fixed-variant">
-                We offer a complimentary 15-minute consultation to help you find the right path for your needs.
+                We offer a complimentary 15-minute consultation to help you find the right path for
+                your needs.
               </p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
                 <a

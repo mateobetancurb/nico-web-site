@@ -7,8 +7,8 @@ export function SiteFooter() {
             The Serene Editorial
           </div>
           <p className="font-sans text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400">
-            A clinical sanctuary for the modern individual. Cultivating resilience through poetic and
-            evidence-based practice.
+            A clinical sanctuary for the modern individual. Cultivating resilience through poetic
+            and evidence-based practice.
           </p>
         </div>
         <div className="space-y-4">

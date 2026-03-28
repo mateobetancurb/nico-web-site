@@ -11,8 +11,8 @@ export function ContactSections() {
               Begin Your <span className="text-primary italic">Soft Return</span> to Self.
             </h2>
             <p className="max-w-2xl text-lg leading-relaxed text-on-surface-variant">
-              Whether you have questions about the therapeutic process or are ready to schedule your first
-              session, I am here to provide a safe, non-judgmental space for your journey.
+              Whether you have questions about the therapeutic process or are ready to schedule your
+              first session, I am here to provide a safe, non-judgmental space for your journey.
             </p>
           </div>
         </section>
@@ -169,8 +169,8 @@ export function ContactSections() {
                 Confidentiality Note
               </h4>
               <p className="text-sm leading-relaxed text-on-tertiary-container">
-                Communications via this form are encrypted. However, please refrain from sharing sensitive
-                clinical information until we establish a secure client portal connection.
+                Communications via this form are encrypted. However, please refrain from sharing
+                sensitive clinical information until we establish a secure client portal connection.
               </p>
             </div>
           </div>
@@ -185,33 +185,43 @@ export function ContactSections() {
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">What happens in the first session?</h4>
+              <h4 className="mb-4 font-headline text-xl text-on-surface">
+                What happens in the first session?
+              </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Our first meeting is an &quot;intake&quot; session—a gentle exploration of your history and what
-                brings you here today. We&apos;ll discuss your goals and see if my approach feels like a
-                helpful fit for your needs.
+                Our first meeting is an &quot;intake&quot; session—a gentle exploration of your
+                history and what brings you here today. We&apos;ll discuss your goals and see if my
+                approach feels like a helpful fit for your needs.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">How long do sessions last?</h4>
+              <h4 className="mb-4 font-headline text-xl text-on-surface">
+                How long do sessions last?
+              </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Standard individual sessions are 50 minutes. We call this the &quot;therapeutic hour.&quot;
-                This allows for a focused deep-dive while leaving space for reflection afterward.
+                Standard individual sessions are 50 minutes. We call this the &quot;therapeutic
+                hour.&quot; This allows for a focused deep-dive while leaving space for reflection
+                afterward.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">Do you accept insurance?</h4>
+              <h4 className="mb-4 font-headline text-xl text-on-surface">
+                Do you accept insurance?
+              </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                I operate as an out-of-network provider. I can provide &quot;superbills&quot; which you can
-                submit to your insurance for potential reimbursement depending on your specific plan&apos;s
-                benefits.
+                I operate as an out-of-network provider. I can provide &quot;superbills&quot; which
+                you can submit to your insurance for potential reimbursement depending on your
+                specific plan&apos;s benefits.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">Is therapy confidential?</h4>
+              <h4 className="mb-4 font-headline text-xl text-on-surface">
+                Is therapy confidential?
+              </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Absolutely. Privacy is the cornerstone of healing. Your information is protected by law, with
-                specific exceptions related to safety which we will review in detail during our first session.
+                Absolutely. Privacy is the cornerstone of healing. Your information is protected by
+                law, with specific exceptions related to safety which we will review in detail
+                during our first session.
               </p>
             </div>
           </div>

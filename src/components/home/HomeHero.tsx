@@ -16,8 +16,9 @@ export function HomeHero() {
             Inner Peace
           </h1>
           <p className="mb-8 max-w-lg font-body text-lg leading-relaxed text-on-surface-variant md:text-xl">
-            A curated psychological practice dedicated to your emotional well-being. We combine clinical
-            rigor with an editorial sensitivity to help you navigate life&apos;s complexities.
+            A curated psychological practice dedicated to your emotional well-being. We combine
+            clinical rigor with an editorial sensitivity to help you navigate life&apos;s
+            complexities.
           </p>
           <div className="flex gap-4">
             <a
