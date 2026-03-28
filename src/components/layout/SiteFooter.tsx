@@ -16,24 +16,18 @@ export function SiteFooter() {
             Recursos
           </h4>
           <div className="flex flex-col space-y-2">
-            <a
-              className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
-              href="#"
-            >
+            <span className="text-sm text-slate-500 dark:text-slate-400">
               Política de privacidad
-            </a>
-            <a
-              className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
-              href="#"
-            >
+            </span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">
               Términos y condiciones
-            </a>
-            <a
-              className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
-              href="#"
-            >
+            </span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">
               Credenciales
-            </a>
+            </span>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Resource pages will be published soon.
+            </p>
           </div>
         </div>
         <div className="space-y-4">
@@ -41,24 +35,18 @@ export function SiteFooter() {
             Conectar
           </h4>
           <div className="flex flex-col space-y-2">
-            <a
-              className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
-              href="#"
-            >
+            <span className="text-sm text-slate-500 dark:text-slate-400">
               LinkedIn
-            </a>
-            <a
-              className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
-              href="#"
-            >
+            </span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">
               Instagram
-            </a>
-            <a
-              className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
-              href="#"
-            >
+            </span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">
               Psychology Today
-            </a>
+            </span>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Social profiles can be shared directly during first contact.
+            </p>
           </div>
         </div>
       </div>

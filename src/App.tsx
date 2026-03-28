@@ -8,8 +8,11 @@ import { ServicesSections } from "./components/services/ServicesSections";
 export default function App() {
   return (
     <div className="min-h-svh bg-surface font-body text-on-surface">
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       <SiteNav />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <HomeSections />
         <AboutSections />
         <ServicesSections />

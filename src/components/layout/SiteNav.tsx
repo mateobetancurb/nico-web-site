@@ -1,36 +1,75 @@
-import { navLinkClassName } from "./utils";
+import { useState } from "react";
+import { navLinkClassName, navLinks } from "./utils";
 
 export function SiteNav() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const mobileMenuId = "primary-navigation-mobile";
+
+  function closeMenu() {
+    setIsMenuOpen(false);
+  }
+
   return (
     <header className="fixed top-0 z-50 w-full bg-slate-950/80 shadow-sm glass-nav dark:shadow-none">
-      <nav className="mx-auto flex max-w-7xl items-center justify-between px-8 py-4">
+      <nav
+        className="mx-auto flex max-w-7xl items-center justify-between px-8 py-4"
+        aria-label="Principal"
+      >
         <a
           href="#home"
           className="font-headline text-2xl font-bold italic tracking-tight text-blue-100"
+          onClick={closeMenu}
         >
           Nicolás Betancur
         </a>
-        <div className="hidden items-center gap-x-8 md:flex">
-          <a href="#home" className={navLinkClassName}>
-            Inicio
-          </a>
-          <a href="#about" className={navLinkClassName}>
-            Sobre mí
-          </a>
-          <a href="#services" className={navLinkClassName}>
-            Servicios
-          </a>
-          <a href="#contact" className={navLinkClassName}>
-            Contacto
-          </a>
+        <div className="hidden items-center gap-x-4 md:flex">
+          {navLinks.map((item) => (
+            <a key={item.id} href={item.href} className={navLinkClassName}>
+              {item.label}
+            </a>
+          ))}
         </div>
-        <a
-          href="#contact"
-          className="rounded-full bg-primary px-6 py-2 font-label text-sm font-medium text-on-primary duration-200 ease-in-out hover:scale-95 hover:opacity-90"
-        >
-          Reservar cita
-        </a>
+        <div className="flex items-center gap-3">
+          <a
+            href="#contact"
+            className="inline-flex min-h-11 items-center rounded-full bg-primary px-6 py-2 font-label text-sm font-medium text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+          >
+            Reservar cita
+          </a>
+          <button
+            type="button"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-white/30 text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 md:hidden"
+            aria-controls={mobileMenuId}
+            aria-expanded={isMenuOpen}
+            aria-label={isMenuOpen ? "Cerrar menú principal" : "Abrir menú principal"}
+            onClick={() => {
+              setIsMenuOpen((current) => !current);
+            }}
+          >
+            <span className="material-symbols-outlined" aria-hidden>
+              {isMenuOpen ? "close" : "menu"}
+            </span>
+          </button>
+        </div>
       </nav>
+      <div
+        id={mobileMenuId}
+        className={`${isMenuOpen ? "block" : "hidden"} border-t border-white/10 bg-slate-950/95 px-8 py-4 md:hidden`}
+      >
+        <ul className="space-y-2">
+          {navLinks.map((item) => (
+            <li key={item.id}>
+              <a
+                href={item.href}
+                className="inline-flex min-h-11 w-full items-center rounded-md px-2 font-label text-white transition-colors hover:text-white/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed"
+                onClick={closeMenu}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
     </header>
   );
 }

@@ -13,7 +13,7 @@ export function HomeSpecializations() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:items-stretch">
           <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex flex-1 flex-col">
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary">
+              <span className="material-symbols-outlined mb-6 text-4xl text-primary" aria-hidden>
                 corporate_fare
               </span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
@@ -27,15 +27,20 @@ export function HomeSpecializations() {
             <div className="mt-auto flex justify-end pt-6">
               <a
                 href="#services"
-                className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md font-label font-bold text-primary transition-all hover:gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
-                Saber más <span className="material-symbols-outlined">arrow_forward</span>
+                Saber más{" "}
+                <span className="material-symbols-outlined" aria-hidden>
+                  arrow_forward
+                </span>
               </a>
             </div>
           </div>
           <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex flex-1 flex-col">
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary">groups</span>
+              <span className="material-symbols-outlined mb-6 text-4xl text-primary" aria-hidden>
+                groups
+              </span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
                 Equipos y liderazgo
               </h3>
@@ -47,15 +52,18 @@ export function HomeSpecializations() {
             <div className="mt-auto flex justify-end pt-6">
               <a
                 href="#services"
-                className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md font-label font-bold text-primary transition-all hover:gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
-                Saber más <span className="material-symbols-outlined">arrow_forward</span>
+                Saber más{" "}
+                <span className="material-symbols-outlined" aria-hidden>
+                  arrow_forward
+                </span>
               </a>
             </div>
           </div>
           <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex flex-1 flex-col">
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary">
+              <span className="material-symbols-outlined mb-6 text-4xl text-primary" aria-hidden>
                 psychology
               </span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
@@ -69,9 +77,12 @@ export function HomeSpecializations() {
             <div className="mt-auto flex justify-end pt-6">
               <a
                 href="#services"
-                className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
+                className="inline-flex min-h-11 items-center gap-2 rounded-md font-label font-bold text-primary transition-all hover:gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
-                Saber más <span className="material-symbols-outlined">arrow_forward</span>
+                Saber más{" "}
+                <span className="material-symbols-outlined" aria-hidden>
+                  arrow_forward
+                </span>
               </a>
             </div>
           </div>

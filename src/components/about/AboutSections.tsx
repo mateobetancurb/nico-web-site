@@ -80,13 +80,13 @@ export function AboutSections() {
             </div>
             <div className="flex flex-col justify-between rounded-xl bg-secondary-container p-10">
               <div>
-                <span className="material-symbols-outlined mb-6 text-4xl text-secondary">
+                <span className="material-symbols-outlined mb-6 text-4xl text-secondary" aria-hidden>
                   school
                 </span>
                 <h3 className="mb-4 font-serif text-xl font-bold text-on-secondary-container">
                   Formación
                 </h3>
-                <ul className="space-y-3 text-sm font-medium text-on-secondary-container/80">
+                <ul className="space-y-3 text-sm font-medium text-on-secondary-container">
                   <li>Formación universitaria en Psicología</li>
                   <li>Experiencia en intervención y consultoría organizacional</li>
                   <li>Actualización continua en psicología del trabajo</li>
@@ -95,13 +95,13 @@ export function AboutSections() {
             </div>
             <div className="flex flex-col justify-between rounded-xl bg-tertiary-container p-10">
               <div>
-                <span className="material-symbols-outlined mb-6 text-4xl text-tertiary">
+                <span className="material-symbols-outlined mb-6 text-4xl text-tertiary" aria-hidden>
                   workspace_premium
                 </span>
                 <h3 className="mb-4 font-serif text-xl font-bold text-on-tertiary-container">
                   Compromiso profesional
                 </h3>
-                <ul className="space-y-3 text-sm font-medium text-on-tertiary-container/80">
+                <ul className="space-y-3 text-sm font-medium text-on-tertiary-container">
                   <li>Ejercicio colegiado como psicólogo</li>
                   <li>Confidencialidad y uso responsable de la información</li>
                   <li>Intervenciones alineadas a la evidencia y al contexto de cada cliente</li>
@@ -132,20 +132,20 @@ export function AboutSections() {
             <h3 className="mb-6 font-serif text-3xl font-bold md:text-4xl">
               ¿Tu organización necesita una mirada externa?
             </h3>
-            <p className="mx-auto mb-10 max-w-2xl text-on-primary/80">
+            <p className="mx-auto mb-10 max-w-2xl text-on-primary">
               Ofrezco una primera reunión o llamada exploratoria breve para alinear expectativas y
               ver si puedo acompañarte en lo que buscas.
             </p>
             <div className="flex flex-col justify-center gap-4 sm:flex-row">
               <a
                 href="#contact"
-                className="rounded-full bg-white px-8 py-4 font-label font-bold text-primary transition-colors hover:bg-primary-fixed"
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-white px-8 py-4 font-label font-bold text-primary transition-colors hover:bg-primary-fixed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed"
               >
                 Pedir contacto
               </a>
               <a
                 href="#services"
-                className="rounded-full border border-white/30 px-8 py-4 font-label font-bold transition-colors hover:bg-white/10"
+                className="inline-flex min-h-11 items-center justify-center rounded-full border border-white/30 px-8 py-4 font-label font-bold transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed"
               >
                 Ver servicios
               </a>

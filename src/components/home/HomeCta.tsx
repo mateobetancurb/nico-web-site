@@ -7,13 +7,13 @@ export function HomeCta() {
           <h2 className="mb-8 font-headline text-4xl font-bold text-on-primary italic md:text-5xl">
             ¿Quieres dar un paso concreto en cultura y equipos?
           </h2>
-          <p className="mx-auto mb-12 max-w-xl font-body text-lg text-on-primary/80">
+          <p className="mx-auto mb-12 max-w-xl font-body text-lg text-on-primary">
             Una primera conversación sirve para entender el contexto, las prioridades y si hay
             compatibilidad. Sin compromiso.
           </p>
           <a
             href="#contact"
-            className="inline-block rounded-full bg-secondary-container px-10 py-4 font-label text-xl font-bold text-on-secondary-container transition-all hover:bg-secondary-fixed"
+            className="inline-flex min-h-11 items-center rounded-full bg-secondary-container px-10 py-4 font-label text-xl font-bold text-on-secondary-container transition-all hover:bg-secondary-fixed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-primary"
           >
             Solicitar contacto
           </a>

@@ -27,7 +27,7 @@ export function ServicesSections() {
                 />
               </div>
               <div className="absolute -right-12 -bottom-12 z-10 hidden h-64 w-64 rounded-xl bg-secondary-container p-8 shadow-lg lg:block">
-                <span className="material-symbols-outlined mb-4 text-4xl text-secondary">
+                <span className="material-symbols-outlined mb-4 text-4xl text-secondary" aria-hidden>
                   analytics
                 </span>
                 <p className="font-headline text-xl text-on-secondary-container italic">
@@ -71,10 +71,13 @@ export function ServicesSections() {
               </div>
               <a
                 href="#contact"
-                className="group inline-flex items-center gap-2 rounded-full bg-primary px-8 py-3 font-label font-bold text-on-primary transition-all hover:opacity-90"
+                className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-primary px-8 py-3 font-label font-bold text-on-primary transition-all hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 Consultar diagnóstico
-                <span className="material-symbols-outlined transition-transform group-hover:translate-x-1">
+                <span
+                  className="material-symbols-outlined transition-transform group-hover:translate-x-1"
+                  aria-hidden
+                >
                   arrow_forward
                 </span>
               </a>
@@ -101,7 +104,9 @@ export function ServicesSections() {
                   <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                     <div>
                       <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
-                        <span className="material-symbols-outlined text-sm">forum</span>
+                        <span className="material-symbols-outlined text-sm" aria-hidden>
+                          forum
+                        </span>
                         Diálogo
                       </h4>
                       <p className="text-sm text-on-surface-variant">
@@ -111,7 +116,9 @@ export function ServicesSections() {
                     </div>
                     <div>
                       <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
-                        <span className="material-symbols-outlined text-sm">task_alt</span>
+                        <span className="material-symbols-outlined text-sm" aria-hidden>
+                          task_alt
+                        </span>
                         Compromisos
                       </h4>
                       <p className="text-sm text-on-surface-variant">
@@ -123,7 +130,7 @@ export function ServicesSections() {
                 </div>
                 <a
                   href="#contact"
-                  className="inline-block rounded-full bg-secondary px-8 py-3 font-label font-bold text-on-secondary transition-all hover:opacity-90"
+                  className="inline-flex min-h-11 items-center rounded-full bg-secondary px-8 py-3 font-label font-bold text-on-secondary transition-all hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Solicitar propuesta de taller
                 </a>
@@ -158,7 +165,7 @@ export function ServicesSections() {
                   <h4 className="font-headline text-3xl text-primary">
                     Acompañamiento a liderazgo
                   </h4>
-                  <span className="material-symbols-outlined text-4xl text-tertiary-dim">
+                  <span className="material-symbols-outlined text-4xl text-tertiary-dim" aria-hidden>
                     supervisor_account
                   </span>
                 </div>
@@ -173,23 +180,27 @@ export function ServicesSections() {
                 </span>
                 <a
                   href="#contact"
-                  className="flex items-center gap-1 font-bold text-primary hover:underline"
+                  className="inline-flex min-h-11 items-center gap-1 rounded-md font-bold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Más información{" "}
-                  <span className="material-symbols-outlined text-sm">north_east</span>
+                  <span className="material-symbols-outlined text-sm" aria-hidden>
+                    north_east
+                  </span>
                 </a>
               </div>
             </div>
             <div className="flex flex-col rounded-xl bg-primary p-10 text-on-primary">
-              <span className="material-symbols-outlined mb-6">health_and_safety</span>
+              <span className="material-symbols-outlined mb-6" aria-hidden>
+                health_and_safety
+              </span>
               <h4 className="mb-4 font-headline text-2xl">Riesgos psicosociales</h4>
-              <p className="mb-8 text-sm leading-relaxed text-primary-fixed-dim">
+              <p className="mb-8 text-sm leading-relaxed text-on-primary">
                 Apoyo para identificar factores de riesgo psicosocial y priorizar medidas preventivas
                 y de mejora, en coordinación con prevención y RR. HH.
               </p>
               <a
                 href="#contact"
-                className="mt-auto rounded-full bg-primary-container py-2 text-center text-sm font-bold text-on-primary-container"
+                className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary-container px-4 py-2 text-center text-sm font-bold text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed"
               >
                 Consultar alcance
               </a>
@@ -209,7 +220,7 @@ export function ServicesSections() {
               />
               <a
                 href="#contact"
-                className="text-sm font-bold text-on-secondary-container underline underline-offset-4"
+                className="inline-flex min-h-11 items-center text-sm font-bold text-on-secondary-container underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 Pedir programa a medida
               </a>
@@ -231,7 +242,7 @@ export function ServicesSections() {
                 </p>
                 <a
                   href="#contact"
-                  className="font-label text-xs font-bold tracking-tighter text-primary uppercase hover:opacity-70"
+                  className="inline-flex min-h-11 items-center rounded-md font-label text-xs font-bold tracking-tighter text-primary uppercase hover:opacity-70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Contacto para empresas
                 </a>
@@ -253,13 +264,13 @@ export function ServicesSections() {
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
                 <a
                   href="#contact"
-                  className="rounded-full bg-primary px-10 py-4 font-label font-bold text-on-primary shadow-lg"
+                  className="inline-flex min-h-11 items-center rounded-full bg-primary px-10 py-4 font-label font-bold text-on-primary shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Agendar llamada exploratoria
                 </a>
                 <a
                   href="#contact"
-                  className="rounded-full border border-primary/10 bg-white/50 px-10 py-4 font-label font-bold text-primary backdrop-blur"
+                  className="inline-flex min-h-11 items-center rounded-full border border-primary/10 bg-white/50 px-10 py-4 font-label font-bold text-primary backdrop-blur focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
                   Solicitar propuesta económica
                 </a>
