@@ -9,27 +9,27 @@ export function SiteNav() {
           href="#home"
           className="font-headline text-2xl font-bold italic tracking-tight text-blue-900 dark:text-blue-100"
         >
-          The Serene Editorial
+          La Editorial Serena
         </a>
         <div className="hidden items-center gap-x-8 md:flex">
           <a href="#home" className={navLink}>
-            Home
+            Inicio
           </a>
           <a href="#about" className={navLink}>
-            About
+            Sobre mí
           </a>
           <a href="#services" className={navLink}>
-            Services
+            Servicios
           </a>
           <a href="#contact" className={navLink}>
-            Contact
+            Contacto
           </a>
         </div>
         <a
           href="#contact"
           className="rounded-full bg-primary px-6 py-2 font-label text-sm font-medium text-on-primary duration-200 ease-in-out hover:scale-95 hover:opacity-90"
         >
-          Book Now
+          Reservar
         </a>
       </nav>
     </header>

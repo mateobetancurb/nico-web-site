@@ -5,17 +5,16 @@ export function HomeCta() {
         <div className="editorial-gradient absolute inset-0 opacity-10" />
         <div className="relative z-10">
           <h2 className="mb-8 font-headline text-4xl font-bold text-on-primary italic md:text-5xl">
-            Ready to begin your editorial journey of self-discovery?
+            ¿Listo para comenzar tu viaje editorial de autodescubrimiento?
           </h2>
           <p className="mx-auto mb-12 max-w-xl font-body text-lg text-on-primary/80">
-            Your first consultation is a moment of clarity. Let&apos;s explore the possibilities
-            together.
+            Tu primera consulta es un momento de claridad. Exploremos juntos las posibilidades.
           </p>
           <a
             href="#contact"
             className="inline-block rounded-full bg-secondary-container px-10 py-4 font-label text-xl font-bold text-on-secondary-container transition-all hover:bg-secondary-fixed"
           >
-            Book My Consultation
+            Reservar mi consulta
           </a>
         </div>
       </div>

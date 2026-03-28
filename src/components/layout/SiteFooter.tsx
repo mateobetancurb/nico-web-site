@@ -4,41 +4,41 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-8 text-left md:grid-cols-3">
         <div className="space-y-4">
           <div className="font-serif text-lg font-semibold text-blue-900 dark:text-blue-100">
-            The Serene Editorial
+            La Editorial Serena
           </div>
           <p className="font-sans text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400">
-            A clinical sanctuary for the modern individual. Cultivating resilience through poetic
-            and evidence-based practice.
+            Un santuario clínico para la persona contemporánea. Cultivamos la resiliencia con una
+            práctica poética y basada en la evidencia.
           </p>
         </div>
         <div className="space-y-4">
           <h4 className="font-sans text-sm font-bold tracking-widest text-blue-900 uppercase dark:text-blue-100">
-            Resources
+            Recursos
           </h4>
           <div className="flex flex-col space-y-2">
             <a
               className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
               href="#"
             >
-              Privacy Policy
+              Política de privacidad
             </a>
             <a
               className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
               href="#"
             >
-              Terms of Service
+              Términos del servicio
             </a>
             <a
               className="text-sm text-slate-500 underline-offset-4 transition-all hover:text-blue-700 hover:underline dark:text-slate-400 dark:hover:text-blue-300"
               href="#"
             >
-              Credentials
+              Credenciales
             </a>
           </div>
         </div>
         <div className="space-y-4">
           <h4 className="font-sans text-sm font-bold tracking-widest text-blue-900 uppercase dark:text-blue-100">
-            Connect
+            Conectar
           </h4>
           <div className="flex flex-col space-y-2">
             <a
@@ -64,7 +64,7 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto mt-16 max-w-7xl border-t border-slate-200 px-8 pt-8 text-center md:text-left dark:border-slate-800">
         <p className="font-sans text-xs tracking-wide text-slate-500 dark:text-slate-400">
-          © 2024 The Serene Editorial. Licensed Psychologist.
+          © 2024 La Editorial Serena. Psicóloga colegiada.
         </p>
       </div>
     </footer>

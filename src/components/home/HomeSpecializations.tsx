@@ -4,10 +4,10 @@ export function HomeSpecializations() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-16">
           <h2 className="mb-4 font-headline text-4xl font-bold text-primary">
-            Clinical Specializations
+            Especialidades clínicas
           </h2>
           <p className="font-body text-on-surface-variant">
-            Three pillars of support tailored to your unique circumstances.
+            Tres pilares de apoyo adaptados a tu situación única.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
@@ -15,11 +15,11 @@ export function HomeSpecializations() {
             <div>
               <span className="material-symbols-outlined mb-6 text-4xl text-primary">person</span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
-                Individual Therapy
+                Terapia individual
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Personalized sessions focusing on anxiety, depression, and personal growth in a
-                secure environment.
+                Sesiones personalizadas centradas en la ansiedad, la depresión y el crecimiento
+                personal en un entorno seguro.
               </p>
             </div>
             <div className="flex justify-end">
@@ -27,7 +27,7 @@ export function HomeSpecializations() {
                 href="#services"
                 className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
               >
-                Learn More <span className="material-symbols-outlined">arrow_forward</span>
+                Saber más <span className="material-symbols-outlined">arrow_forward</span>
               </a>
             </div>
           </div>
@@ -35,11 +35,11 @@ export function HomeSpecializations() {
             <div>
               <span className="material-symbols-outlined mb-6 text-4xl text-primary">favorite</span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
-                Couples Therapy
+                Terapia de pareja
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Rekindling connection and improving communication through empathetic mediation and
-                shared understanding.
+                Reavivar la conexión y mejorar la comunicación mediante mediación empática y
+                comprensión mutua.
               </p>
             </div>
             <div className="flex justify-end">
@@ -47,7 +47,7 @@ export function HomeSpecializations() {
                 href="#services"
                 className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
               >
-                Learn More <span className="material-symbols-outlined">arrow_forward</span>
+                Saber más <span className="material-symbols-outlined">arrow_forward</span>
               </a>
             </div>
           </div>
@@ -55,11 +55,11 @@ export function HomeSpecializations() {
             <div>
               <span className="material-symbols-outlined mb-6 text-4xl text-primary">groups</span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
-                Group Therapy
+                Terapia grupal
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Finding strength in shared experiences and collective healing within a curated
-                community of support.
+                Encontrar fuerza en experiencias compartidas y sanación colectiva dentro de una
+                comunidad de apoyo cuidada.
               </p>
             </div>
             <div className="flex justify-end">
@@ -67,7 +67,7 @@ export function HomeSpecializations() {
                 href="#services"
                 className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
               >
-                Learn More <span className="material-symbols-outlined">arrow_forward</span>
+                Saber más <span className="material-symbols-outlined">arrow_forward</span>
               </a>
             </div>
           </div>
