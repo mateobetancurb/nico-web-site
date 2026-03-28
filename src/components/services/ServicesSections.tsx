@@ -7,12 +7,12 @@ export function ServicesSections() {
       <div className="mx-auto max-w-7xl px-8">
         <header className="mx-auto mb-24 text-center">
           <h2 className="mb-6 font-headline text-5xl tracking-tight text-primary md:text-7xl">
-            Nutriendo el <br />
-            <span className="italic">paisaje interior</span>
+            Cultura y equipos <br />
+            <span className="italic">que sostienen el negocio</span>
           </h2>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-on-surface-variant">
-            Intervenciones terapéuticas pensadas como un santuario para el pensamiento. Ofrecemos
-            experiencia clínica con una mirada editorial de compasión y claridad.
+            Servicios de psicología organizacional para dirección y RR. HH.: diagnóstico, talleres,
+            acompañamiento a equipos y bienestar laboral con enfoque práctico y medible.
           </p>
         </header>
 
@@ -21,28 +21,31 @@ export function ServicesSections() {
             <div className="relative lg:col-span-7">
               <div className="aspect-[4/5] overflow-hidden rounded-xl shadow-sm">
                 <img
-                  alt="Consulta iluminada por el sol con plantas y luz suave"
+                  alt="Espacio de trabajo con equipo colaborando"
                   className="h-full w-full object-cover"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHcLWYqCkI5PHqUccVrcUSToeftT5UXwhLfo0BxZHX8hxnOnwvS4bYNC-19Yrwp0GEkHivvGq78iXN0tJbwJAJFFe0GNJ5RI8Z-4qcZVOvcWCNMHHrayCRz7eiWz8YMSYRwois3yftgvDwDvJkI6WqSTvefBPGaKZCU4h9dIdhmD2n4kSglV27VTEJShmhJR8O28PYEEJSsAM_rvThGJ2lCx4TksKiKwygTzOHPdZJsKeINwSIOeAnKswKb4xgqZdZlVM-14z88ULJ"
                 />
               </div>
               <div className="absolute -right-12 -bottom-12 z-10 hidden h-64 w-64 rounded-xl bg-secondary-container p-8 shadow-lg lg:block">
                 <span className="material-symbols-outlined mb-4 text-4xl text-secondary">
-                  self_improvement
+                  analytics
                 </span>
                 <p className="font-headline text-xl text-on-secondary-container italic">
-                  Un espacio para el foco singular y la recuperación personal.
+                  De la intuición a criterios compartidos para actuar.
                 </p>
               </div>
             </div>
             <div className="lg:col-span-5 lg:pl-12">
               <span className="mb-4 block font-label text-xs font-bold tracking-widest text-tertiary uppercase">
-                Santuario personal
+                Diagnóstico
               </span>
-              <h3 className="mb-6 font-headline text-4xl text-on-surface">Terapia individual</h3>
+              <h3 className="mb-6 font-headline text-4xl text-on-surface">
+                Clima y cultura organizacional
+              </h3>
               <p className="mb-8 leading-relaxed text-on-surface-variant">
-                Sesiones uno a uno adaptadas a las complejidades de tu historia única. Nos centramos
-                en la depresión, la ansiedad y el peso silencioso de las transiciones vitales.
+                Entrevistas, grupos focales y, cuando encaja, encuestas para mapear clima, alineación
+                y puntos de fricción. Entregáis un informe con hallazgos priorizados y líneas de
+                acción negociadas con dirección.
               </p>
               <div className="mb-10 space-y-6">
                 <div className="flex gap-4">
@@ -50,18 +53,18 @@ export function ServicesSections() {
                   <div>
                     <h4 className="font-bold text-on-surface">Para quién es</h4>
                     <p className="text-sm text-on-surface-variant">
-                      Adultos que buscan claridad, regulación emocional o sanación de experiencias
-                      pasadas.
+                      Organizaciones en cambio, crecimiento o tensiones recurrentes entre áreas o
+                      mandos.
                     </p>
                   </div>
                 </div>
                 <div className="flex gap-4">
                   <div className="h-10 w-1 bg-tertiary-container" />
                   <div>
-                    <h4 className="font-bold text-on-surface">Qué puedes esperar</h4>
+                    <h4 className="font-bold text-on-surface">Qué recibís</h4>
                     <p className="text-sm text-on-surface-variant">
-                      Sesiones semanales de 50 minutos centradas en la exploración basada en la
-                      evidencia y herramientas prácticas de afrontamiento.
+                      Síntesis ejecutiva, conclusiones y propuesta de intervenciones (talleres,
+                      seguimiento, políticas) acordes al presupuesto y calendario.
                     </p>
                   </div>
                 </div>
@@ -70,7 +73,7 @@ export function ServicesSections() {
                 href="#contact"
                 className="group inline-flex items-center gap-2 rounded-full bg-primary px-8 py-3 font-label font-bold text-on-primary transition-all hover:opacity-90"
               >
-                Consultar terapia individual
+                Consultar diagnóstico
                 <span className="material-symbols-outlined transition-transform group-hover:translate-x-1">
                   arrow_forward
                 </span>
@@ -84,32 +87,36 @@ export function ServicesSections() {
             <div className="grid grid-cols-1 items-center gap-20 lg:grid-cols-2">
               <div className="order-2 lg:order-1">
                 <span className="mb-4 block font-label text-xs font-bold tracking-widest text-secondary uppercase">
-                  Equilibrio compartido
+                  Equipos en acción
                 </span>
-                <h3 className="mb-6 font-headline text-4xl text-on-surface">Terapia de pareja</h3>
+                <h3 className="mb-6 font-headline text-4xl text-on-surface">
+                  Talleres y dinámicas de equipo
+                </h3>
                 <p className="mb-8 leading-relaxed text-on-surface-variant">
-                  Restaurar el puente de la comunicación. Ayudamos a las parejas a desmontar
-                  patrones de conflicto para construir una nueva base de intimidad y respeto mutuo.
+                  Sesiones presenciales u online para mejorar comunicación, feedback, resolución de
+                  conflictos o alineación tras fusiones y reestructuraciones. Cada diseño parte de
+                  vuestros objetivos y del diagnóstico previo cuando existe.
                 </p>
                 <div className="mb-8 rounded-xl border border-outline-variant/10 bg-surface-container-lowest p-8 shadow-sm">
                   <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                    <div>
-                      <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
-                        <span className="material-symbols-outlined text-sm">favorite</span>
-                        Conexión
-                      </h4>
-                      <p className="text-sm text-on-surface-variant">
-                        Profundizar los vínculos emocionales y la intimidad física mediante el
-                        diálogo guiado.
-                      </p>
-                    </div>
                     <div>
                       <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
                         <span className="material-symbols-outlined text-sm">forum</span>
                         Diálogo
                       </h4>
                       <p className="text-sm text-on-surface-variant">
-                        Aprender a decir tu verdad sin levantar barreras defensivas.
+                        Normas claras de participación para que todos puedan aportar sin miedo al
+                        juicio inmediato.
+                      </p>
+                    </div>
+                    <div>
+                      <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
+                        <span className="material-symbols-outlined text-sm">task_alt</span>
+                        Compromisos
+                      </h4>
+                      <p className="text-sm text-on-surface-variant">
+                        Cierre con acuerdos observables y, si procede, seguimiento en semanas
+                        posteriores según lo pactado.
                       </p>
                     </div>
                   </div>
@@ -118,13 +125,13 @@ export function ServicesSections() {
                   href="#contact"
                   className="inline-block rounded-full bg-secondary px-8 py-3 font-label font-bold text-on-secondary transition-all hover:opacity-90"
                 >
-                  Saber más sobre terapia de pareja
+                  Solicitar propuesta de taller
                 </a>
               </div>
               <div className="order-1 lg:order-2">
                 <div className="aspect-video overflow-hidden rounded-xl transition-transform duration-700 hover:rotate-0 lg:aspect-square lg:-rotate-2">
                   <img
-                    alt="Dos tazas de té sobre una mesa de madera"
+                    alt="Sesión de trabajo en grupo alrededor de una mesa"
                     className="h-full w-full object-cover"
                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQUG1JjuXbxJOZ56alrTvS4pl_UCTvWqYOkrGXTmG_9KPJGLVFGshfKI7iTZDiCa-Wg6MjLG3EIxDE5FqENB-M8N4Te-K5qw4_5PIM4ZyBP-ScZz6_3OzAdJAGXQ7juQHxDW4WysOGFngWDvuzwJE5xwwrbAy2XCwXDXd-pK2uyNMVb7NkOf-6fGgO5G8eeB-2KtSv7k0DGrf88BrAP2TO1E1jxKkJb4mk-iFqX0wIVg2AES1yAULNA7pdkoVEd8lDMOe9onrzVaij"
                   />
@@ -136,64 +143,67 @@ export function ServicesSections() {
 
         <section>
           <div className="mb-16 text-center">
-            <h3 className="mb-4 font-headline text-4xl text-on-surface">Grupos terapéuticos</h3>
+            <h3 className="mb-4 font-headline text-4xl text-on-surface">
+              Liderazgo y bienestar laboral
+            </h3>
             <p className="mx-auto max-w-xl text-on-surface-variant italic">
-              Sanar no es un esfuerzo solitario. Únete a una comunidad cuidada de experiencia
-              compartida.
+              Refuerzo de capacidades directivas y cuidado de la salud mental en el trabajo, en
+              coherencia con la normativa y la cultura de vuestra empresa.
             </p>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             <div className="flex flex-col justify-between rounded-xl bg-surface-container-lowest p-10 transition-colors hover:bg-surface-bright md:col-span-2">
               <div>
                 <div className="mb-12 flex items-start justify-between">
-                  <h4 className="font-headline text-3xl text-primary">El círculo de la resiliencia</h4>
+                  <h4 className="font-headline text-3xl text-primary">
+                    Acompañamiento a liderazgo
+                  </h4>
                   <span className="material-symbols-outlined text-4xl text-tertiary-dim">
-                    groups
+                    supervisor_account
                   </span>
                 </div>
                 <p className="mb-8 max-w-md text-on-surface-variant">
-                  Un encuentro semanal para quienes atraviesan el duelo y la pérdida. Encuentra
-                  consuelo en un vocabulario compartido de sanación entre personas que comprenden
-                  el peso de tu camino.
+                  Espacios regulares con mandos intermedios o alta dirección para trabajar estilo de
+                  gestión, escucha, límites saludables y conversaciones difíciles con equipos.
                 </p>
               </div>
               <div className="mt-auto flex items-center justify-between">
                 <span className="font-label text-sm tracking-widest text-tertiary uppercase">
-                  Próxima cohorte: 12 oct
+                  Modalidad a acordar
                 </span>
                 <a
                   href="#contact"
                   className="flex items-center gap-1 font-bold text-primary hover:underline"
                 >
-                  Unirse al círculo{" "}
+                  Más información{" "}
                   <span className="material-symbols-outlined text-sm">north_east</span>
                 </a>
               </div>
             </div>
             <div className="flex flex-col rounded-xl bg-primary p-10 text-on-primary">
-              <span className="material-symbols-outlined mb-6">mindfulness</span>
-              <h4 className="mb-4 font-headline text-2xl">Presencia consciente</h4>
+              <span className="material-symbols-outlined mb-6">health_and_safety</span>
+              <h4 className="mb-4 font-headline text-2xl">Riesgos psicosociales</h4>
               <p className="mb-8 text-sm leading-relaxed text-primary-fixed-dim">
-                Una intensiva de 8 semanas centrada en técnicas de anclaje para la ansiedad crónica
-                y los retos del procesamiento sensorial.
+                Apoyo para identificar factores de riesgo psicosocial y priorizar medidas preventivas
+                y de mejora, en coordinación con prevención y RR. HH.
               </p>
-              <button
-                type="button"
-                className="mt-auto rounded-full bg-primary-container py-2 text-sm font-bold text-on-primary-container"
+              <a
+                href="#contact"
+                className="mt-auto rounded-full bg-primary-container py-2 text-center text-sm font-bold text-on-primary-container"
               >
-                Solo lista de espera
-              </button>
+                Consultar alcance
+              </a>
             </div>
             <div className="flex flex-col rounded-xl bg-secondary-container p-10 md:col-span-1">
               <h4 className="mb-4 font-headline text-2xl text-on-secondary-container">
-                Crianza en transición
+                Programas de bienestar
               </h4>
               <p className="mb-6 text-sm text-on-secondary-fixed-variant">
-                Apoyo para padres y madres que atraviesan un divorcio o cambios importantes en la
-                familia.
+                Itinerarios breves sobre gestión del estrés, desconexión y hábitos en el trabajo
+                híbrido, adaptados al calendario corporativo.
               </p>
               <img
-                alt="Piedras equilibradas junto al agua"
+                alt="Equilibrio y calma en el entorno laboral"
                 className="mb-4 h-32 w-full rounded-lg object-cover opacity-80"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6u4IIwAemtWQ-B9EMYDXJnoyPLtURZQhv_M69EP1iQ9MwFh4JGldf6tLSG-uNG5uFOsgHfkDE7uoPcOeadz9b-YGOfDcxUb3vZjli_mhLoeOOGBJZmQvuPF4giI5ZZRGU8NFeE3lc9M8tAbGA-dDDa5V3gtRlZvrql8U2qQGtFHKOpuAWvRLK6NnINEOAFF839XuSXyZTNzJbJAlcTAx3YDRRPrBH7QXZGVTWGPIRsnHWMGaC0HLZ_sUDzMeR9O5Oc5HFSqkrLbro"
               />
@@ -201,13 +211,13 @@ export function ServicesSections() {
                 href="#contact"
                 className="text-sm font-bold text-on-secondary-container underline underline-offset-4"
               >
-                Detalles y fechas
+                Pedir programa a medida
               </a>
             </div>
             <div className="flex items-center gap-8 rounded-xl bg-surface-container p-10 md:col-span-2">
               <div className="hidden h-40 w-40 shrink-0 overflow-hidden rounded-full sm:block">
                 <img
-                  alt="Ondas suaves en el agua"
+                  alt="Colaboración en oficina"
                   className="h-full w-full object-cover"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDm-CIInNctbUn8ZIenjVFRALi5ctAlqL9eJ_EKPqEKDw7RT9sbO2dGoMNEyik1tPBZBNfT4EhC5_5nLZ7gCg1G_bh-psW7YTa_Z9wCeidKDV1FPQ_KRTEomKDrwlwuTstmatfJdjBOkOHRCV-uY6bIMo8VlwdAI7o4dWQLN9eg1UoO-CSdM7GuzPECoQi_cbeH0_jLrbeS4KSsjVjY9xNtNTtETMkes2oB3G0lU7Tm51W1dxqqB44u3ws0lJxhxl2kMAOH7fuo32O"
                 />
@@ -215,14 +225,15 @@ export function ServicesSections() {
               <div>
                 <h4 className="mb-2 font-headline text-2xl text-on-surface">Bienestar corporativo</h4>
                 <p className="mb-4 text-sm text-on-surface-variant">
-                  Talleres de salud mental a medida para equipos editoriales y creativos. Abordamos
-                  el agotamiento y las presiones particulares del sector creativo.
+                  Paquetes para empresas que quieren ofrecer a sus equipos charlas, espacios de
+                  reflexión y recursos prácticos sin perder el foco en productividad sostenible y
+                  cuidado mutuo.
                 </p>
                 <a
                   href="#contact"
                   className="font-label text-xs font-bold tracking-tighter text-primary uppercase hover:opacity-70"
                 >
-                  Contacto para equipos
+                  Contacto para empresas
                 </a>
               </div>
             </div>
@@ -233,24 +244,24 @@ export function ServicesSections() {
           <div className="relative overflow-hidden rounded-xl bg-tertiary-container p-16">
             <div className="relative z-10">
               <h3 className="mb-6 font-headline text-4xl text-on-tertiary-container">
-                ¿No sabes por dónde empezar?
+                ¿No sabéis por dónde empezar?
               </h3>
               <p className="mb-10 text-lg text-on-tertiary-fixed-variant">
-                Ofrecemos una consulta inicial gratuita de 15 minutos para ayudarte a encontrar el
-                camino adecuado según tus necesidades.
+                Una llamada exploratoria gratuita de unos minutos ayuda a encajar tipo de servicio,
+                alcance y siguientes pasos.
               </p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
                 <a
                   href="#contact"
                   className="rounded-full bg-primary px-10 py-4 font-label font-bold text-on-primary shadow-lg"
                 >
-                  Agendar llamada de descubrimiento
+                  Agendar llamada exploratoria
                 </a>
                 <a
                   href="#contact"
                   className="rounded-full border border-primary/10 bg-white/50 px-10 py-4 font-label font-bold text-primary backdrop-blur"
                 >
-                  Ver tarifas
+                  Solicitar propuesta económica
                 </a>
               </div>
             </div>

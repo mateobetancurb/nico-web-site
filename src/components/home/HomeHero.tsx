@@ -3,7 +3,7 @@ export function HomeHero() {
     <section className="relative flex h-[870px] items-center overflow-hidden">
       <div className="absolute inset-0 z-0">
         <img
-          alt="Paisaje sereno"
+          alt="Entorno de trabajo sereno"
           className="h-full w-full object-cover"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXbkA9KvkP96e2GL0XN4DT1Aa73IM7oD1chOG31HBBbksOBkRCLjZJ5kKetexFOVO9gBw_EPBs6eGWqn_AOeq3WTMTzMUqvBRgciqFALjvY6JnLFnjcVvvz1thzEU04YSg11_Bh1BXEsVRPHGqEf8OxyIo7IoQwrkq2RmF1cHqmRzRH1hLauBQKppXeVPFWGorAZdL6iP8yma8wFjIV87eY8F2R6ogk5Gpb2OTIm3_8ALdK26qPfhfcS7m3GSzDmLxzKHIFGoyEmmT"
         />
@@ -12,20 +12,20 @@ export function HomeHero() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-8">
         <div className="max-w-2xl">
           <h1 className="mb-6 font-headline text-5xl font-bold tracking-tight text-on-primary-fixed italic md:text-7xl">
-            Encuentra tu camino hacia <br />
-            la paz interior
+            Personas y equipos que <br />
+            funcionan mejor en el trabajo
           </h1>
           <p className="mb-8 max-w-lg font-body text-lg leading-relaxed text-on-surface-variant md:text-xl">
-            Una práctica psicológica cuidada, dedicada a tu bienestar emocional. Combinamos rigor
-            clínico con una sensibilidad editorial para ayudarte a navegar las complejidades de la
-            vida.
+            Psicología organizacional aplicada: claridad sobre el clima, la cultura y los procesos
+            humanos en tu empresa, con intervenciones alineadas a la evidencia y a tus objetivos de
+            negocio.
           </p>
           <div className="flex gap-4">
             <a
               href="#contact"
               className="rounded-full bg-primary px-8 py-3 font-label text-lg font-bold text-on-primary transition-all hover:shadow-lg"
             >
-              Comienza tu camino
+              Hablemos de tu organización
             </a>
           </div>
         </div>

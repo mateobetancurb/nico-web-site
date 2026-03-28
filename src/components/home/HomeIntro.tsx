@@ -5,7 +5,7 @@ export function HomeIntro() {
         <div className="relative md:w-1/2">
           <div className="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-high shadow-sm">
             <img
-              alt="Retrato de una terapeuta"
+              alt="Profesional en contexto laboral"
               className="h-full w-full object-cover contrast-125 grayscale"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuDahmygjbe0hu_en2eWBpZcAbqSt2UacYpl2vQea5l1ijuIzDuKZvyij5rs3TVj6XUKxK93UJhLxfJ1tDYfWO_cHOFf1NCnRqnAPrHI_BjxvyHaT6Zbvky3iC4mFBkgUWgUEx8pwjAmX4QmfD68mVYh5pugUEFTNyMWP4-n-8sNfEvWDpwjhoMcPGAqutoxnBlV_8AiY97M2FCcAeJfLI2wZx746SVvKRkK88P8v-SvMEDNoz2rVzOjuqxZ-XYG35-4c2TMLKDgvOIT"
             />
@@ -14,20 +14,19 @@ export function HomeIntro() {
         </div>
         <div className="space-y-8 md:w-1/2">
           <span className="font-label text-sm tracking-widest text-primary uppercase">
-            Nuestra filosofía
+            Cómo trabajo
           </span>
           <h2 className="font-headline text-4xl leading-tight font-bold text-primary italic md:text-5xl">
-            Un santuario para la mente moderna.
+            La organización como sistema de personas.
           </h2>
           <p className="font-body text-lg leading-relaxed text-on-surface-variant">
-            Creo que la terapia debería sentirse menos como una cita clínica y más como un regreso a
-            ti. Aquí creamos espacio para lo no dicho, con prácticas basadas en la evidencia para
-            tejer una narrativa de sanación y resiliencia.
+            Escucho a dirección y equipos, traduzco lo que ocurre en el día a día en datos y
+            hipótesis útiles, y diseño intervenciones que mejoran el clima, la cooperación y el
+            bienestar sin perder de vista los resultados.
           </p>
           <div className="border-l-2 border-tertiary-container pl-6">
             <p className="font-headline text-2xl text-primary italic">
-              &ldquo;El alma es como un animal salvaje. No quiere que la persigan: quiere un lugar
-              seguro donde emerger.&rdquo;
+              &ldquo;Ninguna estrategia resiste una cultura que la contradice.&rdquo;
             </p>
           </div>
         </div>

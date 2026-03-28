@@ -5,16 +5,17 @@ export function HomeCta() {
         <div className="editorial-gradient absolute inset-0 opacity-10" />
         <div className="relative z-10">
           <h2 className="mb-8 font-headline text-4xl font-bold text-on-primary italic md:text-5xl">
-            ¿Listo para comenzar tu viaje editorial de autodescubrimiento?
+            ¿Quieres dar un paso concreto en cultura y equipos?
           </h2>
           <p className="mx-auto mb-12 max-w-xl font-body text-lg text-on-primary/80">
-            Tu primera consulta es un momento de claridad. Exploremos juntos las posibilidades.
+            Una primera conversación sirve para entender contexto, prioridades y encaje. Sin
+            compromiso.
           </p>
           <a
             href="#contact"
             className="inline-block rounded-full bg-secondary-container px-10 py-4 font-label text-xl font-bold text-on-secondary-container transition-all hover:bg-secondary-fixed"
           >
-            Reservar mi consulta
+            Solicitar contacto
           </a>
         </div>
       </div>

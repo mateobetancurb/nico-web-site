@@ -4,11 +4,11 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-8 text-left md:grid-cols-3">
         <div className="space-y-4">
           <div className="font-serif text-lg font-semibold text-blue-900 dark:text-blue-100">
-            La Editorial Serena
+            Nicolás Betancur
           </div>
           <p className="font-sans text-sm leading-relaxed tracking-wide text-slate-500 dark:text-slate-400">
-            Un santuario clínico para la persona contemporánea. Cultivamos la resiliencia con una
-            práctica poética y basada en la evidencia.
+            Psicología organizacional para empresas y equipos: diagnóstico, intervención y
+            acompañamiento basado en evidencia en el ámbito laboral.
           </p>
         </div>
         <div className="space-y-4">
@@ -64,7 +64,7 @@ export function SiteFooter() {
       </div>
       <div className="mx-auto mt-16 max-w-7xl border-t border-slate-200 px-8 pt-8 text-center md:text-left dark:border-slate-800">
         <p className="font-sans text-xs tracking-wide text-slate-500 dark:text-slate-400">
-          © 2024 La Editorial Serena. Psicóloga colegiada.
+          © 2026 Nicolás Betancur. Psicólogo colegiado.
         </p>
       </div>
     </footer>

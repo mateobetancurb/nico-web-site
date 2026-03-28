@@ -4,22 +4,24 @@ export function HomeSpecializations() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-16">
           <h2 className="mb-4 font-headline text-4xl font-bold text-primary">
-            Especialidades clínicas
+            Psicología organizacional
           </h2>
           <p className="font-body text-on-surface-variant">
-            Tres pilares de apoyo adaptados a tu situación única.
+            Tres áreas de intervención para fortalecer cómo trabajáis juntos.
           </p>
         </div>
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex min-h-[400px] flex-col justify-between rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div>
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary">person</span>
+              <span className="material-symbols-outlined mb-6 text-4xl text-primary">
+                corporate_fare
+              </span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
-                Terapia individual
+                Clima y cultura
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Sesiones personalizadas centradas en la ansiedad, la depresión y el crecimiento
-                personal en un entorno seguro.
+                Diagnóstico del ambiente laboral, alineación de valores con la práctica cotidiana y
+                acciones para mejorar la confianza y la comunicación en la organización.
               </p>
             </div>
             <div className="flex justify-end">
@@ -33,13 +35,13 @@ export function HomeSpecializations() {
           </div>
           <div className="flex min-h-[400px] flex-col justify-between rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2 md:mt-12">
             <div>
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary">favorite</span>
+              <span className="material-symbols-outlined mb-6 text-4xl text-primary">groups</span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
-                Terapia de pareja
+                Equipos y liderazgo
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Reavivar la conexión y mejorar la comunicación mediante mediación empática y
-                comprensión mutua.
+                Facilitación, talleres y acompañamiento a mandos intermedios y equipos para
+                clarificar roles, resolver fricciones y tomar decisiones con más criterio humano.
               </p>
             </div>
             <div className="flex justify-end">
@@ -53,13 +55,15 @@ export function HomeSpecializations() {
           </div>
           <div className="flex min-h-[400px] flex-col justify-between rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div>
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary">groups</span>
+              <span className="material-symbols-outlined mb-6 text-4xl text-primary">
+                psychology
+              </span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
-                Terapia grupal
+                Bienestar y riesgos psicosociales
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Encontrar fuerza en experiencias compartidas y sanación colectiva dentro de una
-                comunidad de apoyo cuidada.
+                Prevención y abordaje de la carga mental, el estrés y el desgaste, con enfoque
+                ético y respetuoso con la normativa y las buenas prácticas en salud laboral.
               </p>
             </div>
             <div className="flex justify-end">

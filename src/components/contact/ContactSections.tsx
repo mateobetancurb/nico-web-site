@@ -8,11 +8,12 @@ export function ContactSections() {
         <section className="mb-20">
           <div className="max-w-3xl">
             <h2 className="mb-6 font-headline text-5xl leading-tight font-bold tracking-tight text-on-surface md:text-6xl">
-              Comienza tu <span className="text-primary italic">regreso suave</span> a ti.
+              Hablemos de <span className="text-primary italic">vuestra organización</span>.
             </h2>
             <p className="max-w-2xl text-lg leading-relaxed text-on-surface-variant">
-              Tengas dudas sobre el proceso terapéutico o quieras reservar tu primera sesión,
-              estoy aquí para ofrecerte un espacio seguro y libre de juicio en tu camino.
+              Si representáis a una empresa, a RR. HH. o a un equipo con necesidad de apoyo
+              psicológico-organizacional, escribidme. También atiendo consultas de profesionales que
+              buscan orientación sobre intervención en su contexto laboral.
             </p>
           </div>
         </section>
@@ -52,19 +53,25 @@ export function ContactSections() {
                     type="button"
                     className="rounded-full bg-secondary-container px-5 py-2 text-sm font-medium text-on-secondary-container transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
-                    Terapia individual
+                    Diagnóstico organizacional
                   </button>
                   <button
                     type="button"
                     className="rounded-full bg-secondary-container px-5 py-2 text-sm font-medium text-on-secondary-container transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
-                    Terapia de pareja
+                    Talleres
                   </button>
                   <button
                     type="button"
                     className="rounded-full bg-secondary-container px-5 py-2 text-sm font-medium text-on-secondary-container transition-colors hover:bg-secondary hover:text-on-secondary"
                   >
-                    Consulta clínica
+                    Acompañamiento a equipos
+                  </button>
+                  <button
+                    type="button"
+                    className="rounded-full bg-secondary-container px-5 py-2 text-sm font-medium text-on-secondary-container transition-colors hover:bg-secondary hover:text-on-secondary"
+                  >
+                    Otro
                   </button>
                 </div>
               </div>
@@ -74,7 +81,7 @@ export function ContactSections() {
                 </label>
                 <input
                   className="w-full rounded-lg border-none bg-surface-container-highest p-4 transition-all focus:ring-2 focus:ring-primary/20"
-                  placeholder="¿De qué se trata?"
+                  placeholder="Empresa, tamaño del equipo, urgencia…"
                   type="text"
                 />
               </div>
@@ -84,7 +91,7 @@ export function ContactSections() {
                 </label>
                 <textarea
                   className="w-full rounded-lg border-none bg-surface-container-highest p-4 transition-all focus:ring-2 focus:ring-primary/20"
-                  placeholder="Comparte lo que te resulte cómodo, tanto como quieras..."
+                  placeholder="Contexto, objetivos y cualquier dato que consideres útil…"
                   rows={5}
                 />
               </div>
@@ -107,6 +114,9 @@ export function ContactSections() {
                 <h3 className="border-l-4 border-tertiary-container pl-4 font-headline text-2xl text-primary">
                   Contacto directo
                 </h3>
+                <p className="text-sm text-on-surface-variant">
+                  Sustituye estos datos por tu correo, teléfono y ubicación reales.
+                </p>
                 <div className="space-y-6">
                   <div className="flex items-start gap-5">
                     <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary-container text-on-primary-container">
@@ -118,9 +128,9 @@ export function ContactSections() {
                       </p>
                       <a
                         className="text-lg font-medium transition-colors hover:text-primary"
-                        href="mailto:hello@sereneeditorial.com"
+                        href="mailto:contacto@ejemplo.com"
                       >
-                        hello@sereneeditorial.com
+                        contacto@ejemplo.com
                       </a>
                     </div>
                   </div>
@@ -132,7 +142,7 @@ export function ContactSections() {
                       <p className="mb-1 font-label text-xs tracking-widest text-on-surface-variant uppercase">
                         Teléfono
                       </p>
-                      <p className="text-lg font-medium">+1 (555) 234-8901</p>
+                      <p className="text-lg font-medium">+00 000 000 000</p>
                     </div>
                   </div>
                   <div className="flex items-start gap-5">
@@ -141,12 +151,12 @@ export function ContactSections() {
                     </div>
                     <div>
                       <p className="mb-1 font-label text-xs tracking-widest text-on-surface-variant uppercase">
-                        Consultorio
+                        Ubicación
                       </p>
                       <p className="text-lg leading-relaxed font-medium">
-                        42nd Haven St., Suite 400
+                        Ciudad, país
                         <br />
-                        Portland, OR 97201
+                        (Consultas presenciales u online según acuerdo)
                       </p>
                     </div>
                   </div>
@@ -156,9 +166,9 @@ export function ContactSections() {
 
             <div className="relative aspect-video overflow-hidden rounded-xl shadow-2xl shadow-on-surface/5">
               <img
-                alt="Consulta minimalista con luz natural"
+                alt="Espacio de reuniones profesional"
                 className="h-full w-full object-cover grayscale-[20%] transition-all duration-700 hover:grayscale-0"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKvn9cQTYp_yUKc9Pfhdrcy1mAMsheD61ZyL9zlG9afM123uVjVPEVa8N_zDc1Tn2lO-Tkl4lrfK2eypYw6e-vP7uQRzhNK4LP0vOQLh8NHI7ovxkCtOW8yobNe59JpM5KR3h0zV89BHBKZG5hfIg8HH5_poOKZfXQzEz346yZ1d9LF9LG0Z8_wB0tRnGlL76ziUyUH1swHtMx9mSdzHWwQBIqVun0jmBixbxAhOl5Q4QI1O5yNvOYjokhozSWuJqEzz3OhV9WcSNX"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKvn9cQTYp_yUKc9Pfhdrcy1mAMsheD61ZyL9zlG9afM123uVjVPEVa8N_zDc1Tn2lO-Tkl4lrfK2eypYw6e-vP7uQRzhNK4LP0vOQLh8NHI7ovxkCtOW8yobNe59JpM5KR3h0zV89BHBKZG5hfIg8HH5_poOKZfXQzEz346yZ1d9LF0LG0Z8_wB0tRnGlL76ziUyUH1swHtMx9mSdzHWwQBIqVun0jmBixbxAhOl5Q4QI1O5yNvOYjokhozSWuJqEzz3OhV9WcSNX"
               />
               <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
             </div>
@@ -169,8 +179,9 @@ export function ContactSections() {
                 Nota sobre confidencialidad
               </h4>
               <p className="text-sm leading-relaxed text-on-tertiary-container">
-                Las comunicaciones por este formulario van cifradas. Aun así, evita compartir
-                información clínica sensible hasta que activemos un canal seguro de cliente.
+                Las comunicaciones por este formulario van cifradas. En proyectos con empresas, los
+                informes agregados protegen la identidad individual; los datos sensibles se tratan
+                según acuerdo de confidencialidad y normativa aplicable.
               </p>
             </div>
           </div>
@@ -179,48 +190,50 @@ export function ContactSections() {
         <section className="mt-32">
           <div className="mb-16 text-center">
             <span className="font-label text-xs font-bold tracking-[0.2em] text-primary uppercase">
-              Claridad y calma
+              Dudas habituales
             </span>
             <h3 className="mt-4 font-headline text-4xl">Preguntas frecuentes</h3>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
               <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Qué ocurre en la primera sesión?
+                ¿Qué ocurre en el primer contacto?
               </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Nuestro primer encuentro es una sesión de valoración: una exploración respetuosa de
-                tu historia y de lo que te trae hoy. Hablamos de tus objetivos y comprobamos si mi
-                enfoque encaja con lo que necesitas.
+                Es una conversación exploratoria: entiendo contexto, interlocutores y objetivos,
+                respondo a dudas sobre metodología y plazos, y valoramos si tiene sentido una
+                propuesta formal.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
               <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Cuánto duran las sesiones?
+                ¿Cuánto duran talleres y sesiones?
               </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Las sesiones individuales estándar son de 50 minutos. Lo llamamos la &quot;hora
-                terapéutica&quot;: tiempo de trabajo profundo con margen para integrar después.
+                Depende del diseño: los talleres suelen ir de mediodía a jornada completa; el
+                acompañamiento a equipos o liderazgo se acuerda en bloques recurrentes (p. ej.
+                quincenales). Lo concretamos en la propuesta.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
               <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Aceptas seguros médicos?
+                ¿Cómo se factura?
               </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Trabajo fuera de la red de aseguradoras. Puedo facilitarte facturas detalladas
-                (&quot;superbills&quot;) para que las presentes a tu seguro y valoren el reembolso
-                según tu póliza.
+                Trabajo con presupuestos cerrados por proyecto o honorarios por jornada, según
+                alcance. Las empresas reciben documentación adecuada para su contabilidad; los
+                detalles se acuerdan por escrito antes de iniciar.
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
               <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿La terapia es confidencial?
+                ¿Qué confidencialidad hay en entornos laborales?
               </h4>
               <p className="leading-relaxed text-on-surface-variant">
-                Por supuesto. La privacidad es la base de la sanación. Tu información está protegida
-                por ley, con excepciones concretas relacionadas con la seguridad, que revisaremos con
-                detalle en la primera sesión.
+                Los contenidos individuales de entrevistas o grupos focales no se exponen con
+                identificación sin consentimiento; los informes priorizan patrones y
+                recomendaciones. Las excepciones legales o de seguridad se revisan al inicio del
+                encargo.
               </p>
             </div>
           </div>

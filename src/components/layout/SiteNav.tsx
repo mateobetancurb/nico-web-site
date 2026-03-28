@@ -9,7 +9,7 @@ export function SiteNav() {
           href="#home"
           className="font-headline text-2xl font-bold italic tracking-tight text-blue-900 dark:text-blue-100"
         >
-          La Editorial Serena
+          Nicolás Betancur
         </a>
         <div className="hidden items-center gap-x-8 md:flex">
           <a href="#home" className={navLink}>
