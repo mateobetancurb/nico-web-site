@@ -130,7 +130,7 @@ export function AboutSections() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-5xl px-8">
+        <section className="mx-auto w-full max-w-7xl">
           <div className="rounded-xl bg-primary p-12 text-center text-on-primary">
             <h3 className="mb-6 font-serif text-3xl font-bold md:text-4xl">
               ¿Tu organización necesita una mirada externa?
