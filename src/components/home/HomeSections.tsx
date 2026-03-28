@@ -1,7 +1,7 @@
-import { HomeCta } from "./HomeCta";
-import { HomeHero } from "./HomeHero";
-import { HomeIntro } from "./HomeIntro";
-import { HomeSpecializations } from "./HomeSpecializations";
+import { HomeCta } from "@/components/home/HomeCta";
+import { HomeHero } from "@/components/home/HomeHero";
+import { HomeIntro } from "@/components/home/HomeIntro";
+import { HomeSpecializations } from "@/components/home/HomeSpecializations";
 
 export function HomeSections() {
   return (

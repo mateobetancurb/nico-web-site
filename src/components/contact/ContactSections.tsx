@@ -1,17 +1,8 @@
 import { useState } from "react";
 import type { FormEvent } from "react";
-
-type ContactFormData = {
-  fullName: string;
-  email: string;
-  topic: string;
-  subject: string;
-  message: string;
-};
-
-type ContactFormErrors = Partial<Record<keyof ContactFormData, string>>;
-
-const topicOptions = ["Diagnóstico organizacional", "Talleres", "Acompañamiento a equipos", "Otro"];
+import type { ContactFormData, ContactFormErrors } from "@/components/contact/types";
+import { contactFaq } from "@/components/contact/data";
+import { contactTopicOptions } from "@/components/contact/utils";
 
 const initialFormData: ContactFormData = {
   fullName: "",
@@ -171,13 +162,13 @@ export function ContactSections() {
                     ¿En qué puedo ayudarte?
                   </legend>
                   <div className="mt-3 flex flex-wrap gap-3">
-                    {topicOptions.map((option) => {
-                      const inputId = `topic-${option.toLowerCase().replaceAll(" ", "-")}`;
-                      const isSelected = formData.topic === option;
+                    {contactTopicOptions.map((option) => {
+                      const inputId = `topic-${option.id}`;
+                      const isSelected = formData.topic === option.label;
 
                       return (
                         <label
-                          key={option}
+                          key={option.id}
                           htmlFor={inputId}
                           className={`inline-flex min-h-11 cursor-pointer items-center rounded-full border px-5 py-2 text-sm font-medium transition-colors ${
                             isSelected
@@ -189,7 +180,7 @@ export function ContactSections() {
                             id={inputId}
                             type="radio"
                             name="topic"
-                            value={option}
+                            value={option.label}
                             checked={isSelected}
                             className="sr-only"
                             onChange={(event) => {
@@ -199,7 +190,7 @@ export function ContactSections() {
                               handleBlur("topic");
                             }}
                           />
-                          {option}
+                          {option.label}
                         </label>
                       );
                     })}
@@ -384,50 +375,20 @@ export function ContactSections() {
         <section className="mt-32">
           <div className="mb-16 text-center">
             <span className="font-label text-xs font-bold tracking-[0.2em] text-primary uppercase">
-              Dudas habituales
+              {contactFaq.eyebrow}
             </span>
-            <h3 className="mt-4 font-headline text-4xl">Preguntas frecuentes</h3>
+            <h3 className="mt-4 font-headline text-4xl">{contactFaq.title}</h3>
           </div>
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
-            <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Qué ocurre en el primer contacto?
-              </h4>
-              <p className="leading-relaxed text-on-surface-variant">
-                Es una conversación exploratoria: entiendo tu contexto, quiénes intervienen y qué
-                buscas, respondo tus dudas sobre metodología y plazos, y vemos juntos si te conviene
-                una propuesta formal.
-              </p>
-            </div>
-            <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Cuánto duran talleres y sesiones?
-              </h4>
-              <p className="leading-relaxed text-on-surface-variant">
-                Depende del diseño: los talleres suelen ir de mediodía a jornada completa; el
-                acompañamiento a equipos o liderazgo se acuerda en bloques recurrentes (p. ej.
-                quincenales). Lo concretamos contigo en la propuesta.
-              </p>
-            </div>
-            <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">¿Cómo se factura?</h4>
-              <p className="leading-relaxed text-on-surface-variant">
-                Trabajo con presupuestos cerrados por proyecto o honorarios por jornada, según
-                alcance. Te entrego documentación adecuada para la contabilidad de la empresa; los
-                detalles los acordamos por escrito antes de iniciar.
-              </p>
-            </div>
-            <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Qué confidencialidad hay en entornos laborales?
-              </h4>
-              <p className="leading-relaxed text-on-surface-variant">
-                Los contenidos individuales de entrevistas o grupos focales no se exponen con
-                identificación sin consentimiento; los informes priorizan patrones y
-                recomendaciones. Las excepciones legales o de seguridad se revisan al inicio del
-                encargo.
-              </p>
-            </div>
+            {contactFaq.items.map((item) => (
+              <div
+                key={item.id}
+                className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg"
+              >
+                <h4 className="mb-4 font-headline text-xl text-on-surface">{item.question}</h4>
+                <p className="leading-relaxed text-on-surface-variant">{item.answer}</p>
+              </div>
+            ))}
           </div>
         </section>
       </div>

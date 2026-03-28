@@ -259,7 +259,7 @@ export function ServicesSections() {
           </div>
         </section>
 
-        <section className="mx-auto mt-40 max-w-4xl px-8 text-center">
+        <section className="mx-auto mt-40 w-full max-w-7xl text-center">
           <div className="relative overflow-hidden rounded-xl bg-tertiary-container p-16">
             <div className="relative z-10">
               <h3 className="mb-6 font-headline text-4xl text-on-tertiary-container">
