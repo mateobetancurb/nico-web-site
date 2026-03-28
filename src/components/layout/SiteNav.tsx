@@ -28,7 +28,7 @@ export function SiteNav() {
           href="#contact"
           className="rounded-full bg-primary px-6 py-2 font-label text-sm font-medium text-on-primary duration-200 ease-in-out hover:scale-95 hover:opacity-90"
         >
-          Reservar
+          Reservar cita
         </a>
       </nav>
     </header>
