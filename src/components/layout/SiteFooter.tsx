@@ -22,9 +22,7 @@ export function SiteFooter() {
             <span className="text-sm text-slate-500 dark:text-slate-400">
               Términos y condiciones
             </span>
-            <span className="text-sm text-slate-500 dark:text-slate-400">
-              Credenciales
-            </span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">Credenciales</span>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Resource pages will be published soon.
             </p>
@@ -35,15 +33,9 @@ export function SiteFooter() {
             Conectar
           </h4>
           <div className="flex flex-col space-y-2">
-            <span className="text-sm text-slate-500 dark:text-slate-400">
-              LinkedIn
-            </span>
-            <span className="text-sm text-slate-500 dark:text-slate-400">
-              Instagram
-            </span>
-            <span className="text-sm text-slate-500 dark:text-slate-400">
-              Psychology Today
-            </span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">LinkedIn</span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">Instagram</span>
+            <span className="text-sm text-slate-500 dark:text-slate-400">Psychology Today</span>
             <p className="text-xs text-slate-500 dark:text-slate-400">
               Social profiles can be shared directly during first contact.
             </p>

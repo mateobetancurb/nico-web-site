@@ -17,8 +17,8 @@ export function HomeHero() {
           </h1>
           <p className="mb-8 max-w-lg font-body text-lg leading-relaxed text-on-primary-fixed md:text-xl">
             Psicología organizacional aplicada: claridad sobre el clima, la cultura y los procesos
-            humanos en tu empresa, con intervenciones alineadas con la evidencia y con tus objetivos de
-            negocio.
+            humanos en tu empresa, con intervenciones alineadas con la evidencia y con tus objetivos
+            de negocio.
           </p>
           <div className="flex gap-4">
             <a

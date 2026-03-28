@@ -80,7 +80,10 @@ export function AboutSections() {
             </div>
             <div className="flex flex-col justify-between rounded-xl bg-secondary-container p-10">
               <div>
-                <span className="material-symbols-outlined mb-6 text-4xl text-secondary" aria-hidden>
+                <span
+                  className="material-symbols-outlined mb-6 text-4xl text-secondary"
+                  aria-hidden
+                >
                   school
                 </span>
                 <h3 className="mb-4 font-serif text-xl font-bold text-on-secondary-container">
@@ -118,8 +121,8 @@ export function AboutSections() {
                 <div className="max-w-md rounded-lg bg-white/90 p-8">
                   <h3 className="mb-2 font-serif text-xl font-bold">Espacio para conversar</h3>
                   <p className="text-sm text-on-surface-variant">
-                    Las sesiones y talleres se diseñan para que los equipos puedan hablar con rigor y
-                    sin humillar a nadie: reglas claras, tiempo suficiente y seguimiento.
+                    Las sesiones y talleres se diseñan para que los equipos puedan hablar con rigor
+                    y sin humillar a nadie: reglas claras, tiempo suficiente y seguimiento.
                   </p>
                 </div>
               </div>

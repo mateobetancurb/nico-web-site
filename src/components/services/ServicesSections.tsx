@@ -27,7 +27,10 @@ export function ServicesSections() {
                 />
               </div>
               <div className="absolute -right-12 -bottom-12 z-10 hidden h-64 w-64 rounded-xl bg-secondary-container p-8 shadow-lg lg:block">
-                <span className="material-symbols-outlined mb-4 text-4xl text-secondary" aria-hidden>
+                <span
+                  className="material-symbols-outlined mb-4 text-4xl text-secondary"
+                  aria-hidden
+                >
                   analytics
                 </span>
                 <p className="font-headline text-xl text-on-secondary-container italic">
@@ -43,9 +46,9 @@ export function ServicesSections() {
                 Clima y cultura organizacional
               </h3>
               <p className="mb-8 leading-relaxed text-on-surface-variant">
-                Entrevistas, grupos focales y, cuando encaja, encuestas para mapear clima, alineación
-                y puntos de fricción. Recibes un informe con hallazgos priorizados y líneas de
-                acción negociadas con dirección.
+                Entrevistas, grupos focales y, cuando encaja, encuestas para mapear clima,
+                alineación y puntos de fricción. Recibes un informe con hallazgos priorizados y
+                líneas de acción negociadas con dirección.
               </p>
               <div className="mb-10 space-y-6">
                 <div className="flex gap-4">
@@ -165,7 +168,10 @@ export function ServicesSections() {
                   <h4 className="font-headline text-3xl text-primary">
                     Acompañamiento a liderazgo
                   </h4>
-                  <span className="material-symbols-outlined text-4xl text-tertiary-dim" aria-hidden>
+                  <span
+                    className="material-symbols-outlined text-4xl text-tertiary-dim"
+                    aria-hidden
+                  >
                     supervisor_account
                   </span>
                 </div>
@@ -195,8 +201,8 @@ export function ServicesSections() {
               </span>
               <h4 className="mb-4 font-headline text-2xl">Riesgos psicosociales</h4>
               <p className="mb-8 text-sm leading-relaxed text-on-primary">
-                Apoyo para identificar factores de riesgo psicosocial y priorizar medidas preventivas
-                y de mejora, en coordinación con prevención y RR. HH.
+                Apoyo para identificar factores de riesgo psicosocial y priorizar medidas
+                preventivas y de mejora, en coordinación con prevención y RR. HH.
               </p>
               <a
                 href="#contact"
@@ -234,7 +240,9 @@ export function ServicesSections() {
                 />
               </div>
               <div>
-                <h4 className="mb-2 font-headline text-2xl text-on-surface">Bienestar corporativo</h4>
+                <h4 className="mb-2 font-headline text-2xl text-on-surface">
+                  Bienestar corporativo
+                </h4>
                 <p className="mb-4 text-sm text-on-surface-variant">
                   Paquetes para empresas que quieren ofrecer a sus equipos charlas, espacios de
                   reflexión y recursos prácticos sin perder el foco en productividad sostenible y
@@ -258,8 +266,8 @@ export function ServicesSections() {
                 ¿No sabes por dónde empezar?
               </h3>
               <p className="mb-10 text-lg text-on-tertiary-fixed-variant">
-                Una llamada exploratoria gratuita de unos minutos ayuda a definir el tipo de servicio,
-                alcance y siguientes pasos.
+                Una llamada exploratoria gratuita de unos minutos ayuda a definir el tipo de
+                servicio, alcance y siguientes pasos.
               </p>
               <div className="flex flex-col justify-center gap-4 sm:flex-row">
                 <a

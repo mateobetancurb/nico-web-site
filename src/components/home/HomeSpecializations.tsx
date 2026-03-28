@@ -70,8 +70,8 @@ export function HomeSpecializations() {
                 Bienestar y riesgos psicosociales
               </h3>
               <p className="font-body leading-relaxed text-on-surface-variant">
-                Prevención y abordaje de la carga mental, el estrés y el desgaste, con enfoque
-                ético y respetuoso con la normativa y las buenas prácticas en salud laboral.
+                Prevención y abordaje de la carga mental, el estrés y el desgaste, con enfoque ético
+                y respetuoso con la normativa y las buenas prácticas en salud laboral.
               </p>
             </div>
             <div className="mt-auto flex justify-end pt-6">

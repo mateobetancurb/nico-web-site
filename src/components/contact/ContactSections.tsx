@@ -11,12 +11,7 @@ type ContactFormData = {
 
 type ContactFormErrors = Partial<Record<keyof ContactFormData, string>>;
 
-const topicOptions = [
-  "Diagnóstico organizacional",
-  "Talleres",
-  "Acompañamiento a equipos",
-  "Otro",
-];
+const topicOptions = ["Diagnóstico organizacional", "Talleres", "Acompañamiento a equipos", "Otro"];
 
 const initialFormData: ContactFormData = {
   fullName: "",
@@ -95,8 +90,8 @@ export function ContactSections() {
             </h2>
             <p className="max-w-2xl text-lg leading-relaxed text-on-surface-variant">
               Si representas a una empresa, a RR. HH. o a un equipo con necesidad de apoyo
-              psicológico-organizacional, escríbeme. También atiendo consultas de colegas que
-              buscan orientación sobre intervención en el trabajo.
+              psicológico-organizacional, escríbeme. También atiendo consultas de colegas que buscan
+              orientación sobre intervención en el trabajo.
             </p>
           </div>
         </section>
@@ -379,7 +374,8 @@ export function ContactSections() {
               <p className="text-sm leading-relaxed text-on-tertiary-container">
                 Esta web debe publicarse siempre con HTTPS para proteger la información en tránsito.
                 En proyectos con empresas, los informes agregados protegen la identidad individual;
-                los datos sensibles se tratan según acuerdo de confidencialidad y normativa aplicable.
+                los datos sensibles se tratan según acuerdo de confidencialidad y normativa
+                aplicable.
               </p>
             </div>
           </div>
@@ -414,9 +410,7 @@ export function ContactSections() {
               </p>
             </div>
             <div className="rounded-xl bg-surface-container-lowest p-10 transition-shadow duration-300 hover:shadow-lg">
-              <h4 className="mb-4 font-headline text-xl text-on-surface">
-                ¿Cómo se factura?
-              </h4>
+              <h4 className="mb-4 font-headline text-xl text-on-surface">¿Cómo se factura?</h4>
               <p className="leading-relaxed text-on-surface-variant">
                 Trabajo con presupuestos cerrados por proyecto o honorarios por jornada, según
                 alcance. Te entrego documentación adecuada para la contabilidad de la empresa; los
