@@ -10,9 +10,9 @@ export function HomeSpecializations() {
             Tres áreas de intervención para fortalecer cómo trabajan en equipo.
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
-          <div className="flex min-h-[400px] flex-col justify-between rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
-            <div>
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:items-stretch">
+          <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
+            <div className="flex flex-1 flex-col">
               <span className="material-symbols-outlined mb-6 text-4xl text-primary">
                 corporate_fare
               </span>
@@ -24,7 +24,7 @@ export function HomeSpecializations() {
                 acciones para mejorar la confianza y la comunicación en la organización.
               </p>
             </div>
-            <div className="flex justify-end">
+            <div className="mt-auto flex justify-end pt-6">
               <a
                 href="#services"
                 className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
@@ -33,8 +33,8 @@ export function HomeSpecializations() {
               </a>
             </div>
           </div>
-          <div className="flex min-h-[400px] flex-col justify-between rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2 md:mt-12">
-            <div>
+          <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
+            <div className="flex flex-1 flex-col">
               <span className="material-symbols-outlined mb-6 text-4xl text-primary">groups</span>
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
                 Equipos y liderazgo
@@ -44,7 +44,7 @@ export function HomeSpecializations() {
                 clarificar roles, resolver fricciones y tomar decisiones con más criterio humano.
               </p>
             </div>
-            <div className="flex justify-end">
+            <div className="mt-auto flex justify-end pt-6">
               <a
                 href="#services"
                 className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
@@ -53,8 +53,8 @@ export function HomeSpecializations() {
               </a>
             </div>
           </div>
-          <div className="flex min-h-[400px] flex-col justify-between rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
-            <div>
+          <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
+            <div className="flex flex-1 flex-col">
               <span className="material-symbols-outlined mb-6 text-4xl text-primary">
                 psychology
               </span>
@@ -66,7 +66,7 @@ export function HomeSpecializations() {
                 ético y respetuoso con la normativa y las buenas prácticas en salud laboral.
               </p>
             </div>
-            <div className="flex justify-end">
+            <div className="mt-auto flex justify-end pt-6">
               <a
                 href="#services"
                 className="flex items-center gap-2 font-label font-bold text-primary transition-all hover:gap-4"
