@@ -1,0 +1,34 @@
+export function HomeHero() {
+  return (
+    <section className="relative flex h-[870px] items-center overflow-hidden">
+      <div className="absolute inset-0 z-0">
+        <img
+          alt="Calming landscape"
+          className="h-full w-full object-cover"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXbkA9KvkP96e2GL0XN4DT1Aa73IM7oD1chOG31HBBbksOBkRCLjZJ5kKetexFOVO9gBw_EPBs6eGWqn_AOeq3WTMTzMUqvBRgciqFALjvY6JnLFnjcVvvz1thzEU04YSg11_Bh1BXEsVRPHGqEf8OxyIo7IoQwrkq2RmF1cHqmRzRH1hLauBQKppXeVPFWGorAZdL6iP8yma8wFjIV87eY8F2R6ogk5Gpb2OTIm3_8ALdK26qPfhfcS7m3GSzDmLxzKHIFGoyEmmT"
+        />
+        <div className="editorial-gradient absolute inset-0 opacity-20" />
+      </div>
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-8">
+        <div className="max-w-2xl">
+          <h1 className="mb-6 font-headline text-5xl font-bold tracking-tight text-on-primary-fixed italic md:text-7xl">
+            Find Your Path to <br />
+            Inner Peace
+          </h1>
+          <p className="mb-8 max-w-lg font-body text-lg leading-relaxed text-on-surface-variant md:text-xl">
+            A curated psychological practice dedicated to your emotional well-being. We combine clinical
+            rigor with an editorial sensitivity to help you navigate life&apos;s complexities.
+          </p>
+          <div className="flex gap-4">
+            <a
+              href="#contact"
+              className="rounded-full bg-primary px-8 py-3 font-label text-lg font-bold text-on-primary transition-all hover:shadow-lg"
+            >
+              Start Your Journey
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
