@@ -1,4 +1,13 @@
+import { WHATSAPP_PHONE_E164_DIGITS } from "@/config/contact";
+
 export function ServicesSections() {
+  function proposalWhatsappHref(packageName: string): string {
+    const base = `https://wa.me/${WHATSAPP_PHONE_E164_DIGITS}`;
+    const message = `Hola Nicolás, me gustaría recibir más información sobre tus servicios ${packageName}`;
+    const params = new URLSearchParams({ text: message });
+    return `${base}?${params.toString()}`;
+  }
+
   return (
     <div
       id="services"
@@ -287,7 +296,9 @@ export function ServicesSections() {
                 <li>Recomendaciones priorizadas por escrito</li>
               </ul>
               <a
-                href="#contact"
+                href={proposalWhatsappHref("Intro")}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-label font-bold text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 Solicitar propuesta económica
@@ -307,7 +318,9 @@ export function ServicesSections() {
                 <li>Plan de seguimiento con indicadores simples</li>
               </ul>
               <a
-                href="#contact"
+                href={proposalWhatsappHref("Team")}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-label font-bold text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 Solicitar propuesta económica
@@ -327,7 +340,9 @@ export function ServicesSections() {
                 <li>Ruta de intervencion trimestral con retroalimentacion</li>
               </ul>
               <a
-                href="#contact"
+                href={proposalWhatsappHref("Executive")}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-label font-bold text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 Solicitar propuesta económica
@@ -336,7 +351,9 @@ export function ServicesSections() {
           </div>
 
           <div className="mt-8 rounded-xl bg-surface-container-low p-6">
-            <h4 className="mb-3 font-headline text-xl text-on-surface">Que puede cambiar el precio</h4>
+            <h4 className="mb-3 font-headline text-xl text-on-surface">
+              Que puede cambiar el precio
+            </h4>
             <ul className="grid grid-cols-1 gap-2 text-sm text-on-surface-variant md:grid-cols-3">
               <li>Tamano del equipo participante</li>
               <li>Numero de sesiones y profundidad del alcance</li>
