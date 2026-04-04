@@ -1,3 +1,5 @@
+import { Award, ExternalLink } from "lucide-react";
+
 type Credential = {
   title: string;
   issuer: string;
@@ -44,9 +46,7 @@ function CredentialLink({ href }: { href: string }) {
       className="inline-flex min-h-11 items-center gap-2 rounded-full border border-primary/30 px-5 py-2 font-label text-sm font-medium text-primary transition-colors hover:bg-primary/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed"
       aria-label="Ver certificado"
     >
-      <span className="material-symbols-outlined text-lg" aria-hidden>
-        open_in_new
-      </span>
+      <ExternalLink className="size-4" aria-hidden />
       Ver certificado
     </a>
   );
@@ -93,9 +93,7 @@ export function HomeCredentials() {
               className="flex h-full flex-col justify-between rounded-xl border border-outline-variant/10 bg-surface-container-low p-8 shadow-sm"
             >
               <div>
-                <span className="material-symbols-outlined mb-6 text-3xl text-tertiary" aria-hidden>
-                  workspace_premium
-                </span>
+                <Award className="mb-6 size-8 text-tertiary" aria-hidden />
                 <h4 className="mb-3 font-serif text-xl font-bold text-on-surface">
                   {credential.title}
                 </h4>

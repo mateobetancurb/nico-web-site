@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Menu, X } from "lucide-react";
 import { navLinkClassName, navLinks } from "@/components/layout/utils";
 
 export function SiteNav() {
@@ -46,9 +47,11 @@ export function SiteNav() {
               setIsMenuOpen((current) => !current);
             }}
           >
-            <span className="material-symbols-outlined" aria-hidden>
-              {isMenuOpen ? "close" : "menu"}
-            </span>
+            {isMenuOpen ? (
+              <X className="size-6" aria-hidden />
+            ) : (
+              <Menu className="size-6" aria-hidden />
+            )}
           </button>
         </div>
       </nav>

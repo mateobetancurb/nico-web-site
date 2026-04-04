@@ -1,3 +1,5 @@
+import { Award, GraduationCap } from "lucide-react";
+
 export function AboutSections() {
   return (
     <div id="about" className="scroll-mt-28 bg-background text-on-surface">
@@ -40,12 +42,7 @@ export function AboutSections() {
             </div>
             <div className="flex flex-col justify-between rounded-xl bg-secondary-container p-10">
               <div>
-                <span
-                  className="material-symbols-outlined mb-6 text-4xl text-secondary"
-                  aria-hidden
-                >
-                  school
-                </span>
+                <GraduationCap className="mb-6 size-9 text-secondary" aria-hidden />
                 <h3 className="mb-4 font-serif text-xl font-bold text-on-secondary-container">
                   Formación
                 </h3>
@@ -58,9 +55,7 @@ export function AboutSections() {
             </div>
             <div className="flex flex-col justify-between rounded-xl bg-tertiary-container p-10">
               <div>
-                <span className="material-symbols-outlined mb-6 text-4xl text-tertiary" aria-hidden>
-                  workspace_premium
-                </span>
+                <Award className="mb-6 size-9 text-tertiary" aria-hidden />
                 <h3 className="mb-4 font-serif text-xl font-bold text-on-tertiary-container">
                   Compromiso profesional
                 </h3>
@@ -76,6 +71,10 @@ export function AboutSections() {
                 alt="Reunión de equipo en espacio de trabajo"
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqBa5KHho2k-uZMabiay_vbFDzATw94wBHWKPEaT-l4wF0-cVNBi6qhSMgGcOj2-EhLShDa6BfdmdODgoyxrh80j_bM0rMC4Ago21VF9HlFEbmDP26m-QDQTLT4eW3tLRoD_sW6Abklr98fp8-XMmO329L29QpIZNV15ws-_ewk4UIBdikZ9a9GzqCG3W4INVKUjgavL3QZEoiIXJtwARbX9lpu5BCz3Aa6TY8drn3pbrNP68cyIO-W0wC7R2yzgSVfKVFIrE_8ujC"
+                width={960}
+                height={320}
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 flex items-end bg-primary/20 p-12 backdrop-blur-[2px]">
                 <div className="max-w-md rounded-lg bg-white/90 p-8">
