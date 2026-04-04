@@ -1,4 +1,5 @@
 import { contactFaq } from "@/components/contact/data";
+import { Mail, MapPin, Phone } from "lucide-react";
 
 export function ContactSections() {
   return (
@@ -38,9 +39,7 @@ export function ContactSections() {
                 <div className="space-y-6">
                   <div className="flex items-start gap-5">
                     <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary-container text-on-primary-container">
-                      <span className="material-symbols-outlined" aria-hidden>
-                        mail
-                      </span>
+                      <Mail className="size-5" aria-hidden />
                     </div>
                     <div>
                       <p className="mb-1 font-label text-xs tracking-widest text-on-surface-variant uppercase">
@@ -56,9 +55,7 @@ export function ContactSections() {
                   </div>
                   <div className="flex items-start gap-5">
                     <div className="flex h-12 w-12 items-center justify-center rounded-full bg-secondary-container text-on-secondary-container">
-                      <span className="material-symbols-outlined" aria-hidden>
-                        call
-                      </span>
+                      <Phone className="size-5" aria-hidden />
                     </div>
                     <div>
                       <p className="mb-1 font-label text-xs tracking-widest text-on-surface-variant uppercase">
@@ -69,9 +66,7 @@ export function ContactSections() {
                   </div>
                   <div className="flex items-start gap-5">
                     <div className="flex h-12 w-12 items-center justify-center rounded-full bg-tertiary-container text-on-tertiary-container">
-                      <span className="material-symbols-outlined" aria-hidden>
-                        location_on
-                      </span>
+                      <MapPin className="size-5" aria-hidden />
                     </div>
                     <div>
                       <p className="mb-1 font-label text-xs tracking-widest text-on-surface-variant uppercase">
@@ -92,6 +87,10 @@ export function ContactSections() {
                 alt="Espacio de reuniones profesional"
                 className="h-full w-full object-cover grayscale-[20%] transition-all duration-700 hover:grayscale-0"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKvn9cQTYp_yUKc9Pfhdrcy1mAMsheD61ZyL9zlG9afM123uVjVPEVa8N_zDc1Tn2lO-Tkl4lrfK2eypYw6e-vP7uQRzhNK4LP0vOQLh8NHI7ovxkCtOW8yobNe59JpM5KR3h0zV89BHBKZG5hfIg8HH5_poOKZfXQzEz346yZ1d9LF0LG0Z8_wB0tRnGlL76ziUyUH1swHtMx9mSdzHWwQBIqVun0jmBixbxAhOl5Q4QI1O5yNvOYjokhozSWuJqEzz3OhV9WcSNX"
+                width={960}
+                height={540}
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-primary/10 mix-blend-multiply" />
             </div>

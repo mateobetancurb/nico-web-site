@@ -1,4 +1,13 @@
 import { WHATSAPP_PHONE_E164_DIGITS } from "@/config/contact";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  BarChart3,
+  CircleCheckBig,
+  MessageSquare,
+  ShieldCheck,
+  UserCog,
+} from "lucide-react";
 
 export function ServicesSections() {
   function proposalWhatsappHref(packageName: string): string {
@@ -33,15 +42,14 @@ export function ServicesSections() {
                   alt="Espacio de trabajo con equipo colaborando"
                   className="h-full w-full object-cover"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHcLWYqCkI5PHqUccVrcUSToeftT5UXwhLfo0BxZHX8hxnOnwvS4bYNC-19Yrwp0GEkHivvGq78iXN0tJbwJAJFFe0GNJ5RI8Z-4qcZVOvcWCNMHHrayCRz7eiWz8YMSYRwois3yftgvDwDvJkI6WqSTvefBPGaKZCU4h9dIdhmD2n4kSglV27VTEJShmhJR8O28PYEEJSsAM_rvThGJ2lCx4TksKiKwygTzOHPdZJsKeINwSIOeAnKswKb4xgqZdZlVM-14z88ULJ"
+                  width={640}
+                  height={800}
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div className="absolute -right-12 -bottom-12 z-10 hidden h-64 w-64 rounded-xl bg-secondary-container p-8 shadow-lg lg:block">
-                <span
-                  className="material-symbols-outlined mb-4 text-4xl text-secondary"
-                  aria-hidden
-                >
-                  analytics
-                </span>
+                <BarChart3 className="mb-4 size-9 text-secondary" aria-hidden />
                 <p className="font-headline text-xl text-on-secondary-container italic">
                   De la intuición a criterios compartidos para actuar.
                 </p>
@@ -86,12 +94,10 @@ export function ServicesSections() {
                 className="group inline-flex min-h-11 items-center gap-2 rounded-full bg-primary px-8 py-3 font-label font-bold text-on-primary transition-all hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
                 Consultar diagnóstico
-                <span
-                  className="material-symbols-outlined transition-transform group-hover:translate-x-1"
+                <ArrowRight
+                  className="size-5 transition-transform group-hover:translate-x-1"
                   aria-hidden
-                >
-                  arrow_forward
-                </span>
+                />
               </a>
             </div>
           </div>
@@ -116,9 +122,7 @@ export function ServicesSections() {
                   <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                     <div>
                       <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
-                        <span className="material-symbols-outlined text-sm" aria-hidden>
-                          forum
-                        </span>
+                        <MessageSquare className="size-4" aria-hidden />
                         Diálogo
                       </h4>
                       <p className="text-sm text-on-surface-variant">
@@ -128,9 +132,7 @@ export function ServicesSections() {
                     </div>
                     <div>
                       <h4 className="mb-2 flex items-center gap-2 font-bold text-primary">
-                        <span className="material-symbols-outlined text-sm" aria-hidden>
-                          task_alt
-                        </span>
+                        <CircleCheckBig className="size-4" aria-hidden />
                         Compromisos
                       </h4>
                       <p className="text-sm text-on-surface-variant">
@@ -153,6 +155,10 @@ export function ServicesSections() {
                     alt="Sesión de trabajo en grupo alrededor de una mesa"
                     className="h-full w-full object-cover"
                     src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQUG1JjuXbxJOZ56alrTvS4pl_UCTvWqYOkrGXTmG_9KPJGLVFGshfKI7iTZDiCa-Wg6MjLG3EIxDE5FqENB-M8N4Te-K5qw4_5PIM4ZyBP-ScZz6_3OzAdJAGXQ7juQHxDW4WysOGFngWDvuzwJE5xwwrbAy2XCwXDXd-pK2uyNMVb7NkOf-6fGgO5G8eeB-2KtSv7k0DGrf88BrAP2TO1E1jxKkJb4mk-iFqX0wIVg2AES1yAULNA7pdkoVEd8lDMOe9onrzVaij"
+                    width={640}
+                    height={640}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>
@@ -177,12 +183,7 @@ export function ServicesSections() {
                   <h4 className="font-headline text-3xl text-primary">
                     Acompañamiento a liderazgo
                   </h4>
-                  <span
-                    className="material-symbols-outlined text-4xl text-tertiary-dim"
-                    aria-hidden
-                  >
-                    supervisor_account
-                  </span>
+                  <UserCog className="size-9 text-tertiary-dim" aria-hidden />
                 </div>
                 <p className="mb-8 max-w-md text-on-surface-variant">
                   Espacios regulares con mandos intermedios o alta dirección para trabajar estilo de
@@ -197,17 +198,12 @@ export function ServicesSections() {
                   href="#contact"
                   className="inline-flex min-h-11 items-center gap-1 rounded-md font-bold text-primary hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
                 >
-                  Más información{" "}
-                  <span className="material-symbols-outlined text-sm" aria-hidden>
-                    north_east
-                  </span>
+                  Más información <ArrowUpRight className="size-4" aria-hidden />
                 </a>
               </div>
             </div>
             <div className="flex flex-col rounded-xl bg-primary p-10 text-on-primary">
-              <span className="material-symbols-outlined mb-6" aria-hidden>
-                health_and_safety
-              </span>
+              <ShieldCheck className="mb-6 size-6" aria-hidden />
               <h4 className="mb-4 font-headline text-2xl">Riesgos psicosociales</h4>
               <p className="mb-8 text-sm leading-relaxed text-on-primary">
                 Apoyo para identificar factores de riesgo psicosocial y priorizar medidas
@@ -232,6 +228,10 @@ export function ServicesSections() {
                 alt="Equilibrio y calma en el entorno laboral"
                 className="mb-4 h-32 w-full rounded-lg object-cover opacity-80"
                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6u4IIwAemtWQ-B9EMYDXJnoyPLtURZQhv_M69EP1iQ9MwFh4JGldf6tLSG-uNG5uFOsgHfkDE7uoPcOeadz9b-YGOfDcxUb3vZjli_mhLoeOOGBJZmQvuPF4giI5ZZRGU8NFeE3lc9M8tAbGA-dDDa5V3gtRlZvrql8U2qQGtFHKOpuAWvRLK6NnINEOAFF839XuSXyZTNzJbJAlcTAx3YDRRPrBH7QXZGVTWGPIRsnHWMGaC0HLZ_sUDzMeR9O5Oc5HFSqkrLbro"
+                width={400}
+                height={128}
+                loading="lazy"
+                decoding="async"
               />
               <a
                 href="#contact"
@@ -246,6 +246,10 @@ export function ServicesSections() {
                   alt="Colaboración en oficina"
                   className="h-full w-full object-cover"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDm-CIInNctbUn8ZIenjVFRALi5ctAlqL9eJ_EKPqEKDw7RT9sbO2dGoMNEyik1tPBZBNfT4EhC5_5nLZ7gCg1G_bh-psW7YTa_Z9wCeidKDV1FPQ_KRTEomKDrwlwuTstmatfJdjBOkOHRCV-uY6bIMo8VlwdAI7o4dWQLN9eg1UoO-CSdM7GuzPECoQi_cbeH0_jLrbeS4KSsjVjY9xNtNTtETMkes2oB3G0lU7Tm51W1dxqqB44u3ws0lJxhxl2kMAOH7fuo32O"
+                  width={160}
+                  height={160}
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <div>

@@ -1,3 +1,5 @@
+import { BadgeCheck } from "lucide-react";
+
 export function HomeIntro() {
   return (
     <section id="home-intro" className="scroll-mt-28 bg-background px-8 py-24 text-on-surface">
@@ -8,7 +10,11 @@ export function HomeIntro() {
               <img
                 alt="Foto de Nicolás Betancur"
                 className="h-full w-full object-cover"
-                src="/photos/nico.jpeg"
+                src="/photos/nico.webp"
+                width={640}
+                height={800}
+                loading="lazy"
+                decoding="async"
               />
             </div>
             <div className="absolute -bottom-6 -left-6 -z-10 h-48 w-48 rounded-full bg-tertiary-container/40 blur-3xl" />
@@ -27,12 +33,7 @@ export function HomeIntro() {
               desde el diagnóstico hasta el seguimiento de los cambios.
             </p>
             <div className="flex items-center gap-4 text-primary">
-              <span
-                className="material-symbols-outlined material-symbols-outlined-filled"
-                aria-hidden
-              >
-                verified
-              </span>
+              <BadgeCheck className="size-6 fill-current" aria-hidden />
               <span className="font-label font-medium tracking-wide">
                 Especialización en psicología organizacional
               </span>

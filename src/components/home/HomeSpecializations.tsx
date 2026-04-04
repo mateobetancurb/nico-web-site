@@ -1,3 +1,5 @@
+import { ArrowRight, Brain, Building2, Users } from "lucide-react";
+
 export function HomeSpecializations() {
   return (
     <section className="bg-surface-container-low px-8 py-24">
@@ -13,9 +15,7 @@ export function HomeSpecializations() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:items-stretch">
           <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex flex-1 flex-col">
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary" aria-hidden>
-                corporate_fare
-              </span>
+              <Building2 className="mb-6 size-9 text-primary" aria-hidden />
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
                 Clima y cultura
               </h3>
@@ -29,18 +29,13 @@ export function HomeSpecializations() {
                 href="#services"
                 className="inline-flex min-h-11 items-center gap-2 rounded-md font-label font-bold text-primary transition-all hover:gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
-                Saber más{" "}
-                <span className="material-symbols-outlined" aria-hidden>
-                  arrow_forward
-                </span>
+                Saber más <ArrowRight className="size-5" aria-hidden />
               </a>
             </div>
           </div>
           <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex flex-1 flex-col">
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary" aria-hidden>
-                groups
-              </span>
+              <Users className="mb-6 size-9 text-primary" aria-hidden />
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
                 Equipos y liderazgo
               </h3>
@@ -54,18 +49,13 @@ export function HomeSpecializations() {
                 href="#services"
                 className="inline-flex min-h-11 items-center gap-2 rounded-md font-label font-bold text-primary transition-all hover:gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
-                Saber más{" "}
-                <span className="material-symbols-outlined" aria-hidden>
-                  arrow_forward
-                </span>
+                Saber más <ArrowRight className="size-5" aria-hidden />
               </a>
             </div>
           </div>
           <div className="flex h-full min-h-[400px] flex-col rounded-xl bg-surface-container-lowest p-11 transition-transform duration-300 hover:-translate-y-2">
             <div className="flex flex-1 flex-col">
-              <span className="material-symbols-outlined mb-6 text-4xl text-primary" aria-hidden>
-                psychology
-              </span>
+              <Brain className="mb-6 size-9 text-primary" aria-hidden />
               <h3 className="mb-4 font-headline text-2xl font-bold text-on-surface">
                 Bienestar y riesgos psicosociales
               </h3>
@@ -79,10 +69,7 @@ export function HomeSpecializations() {
                 href="#services"
                 className="inline-flex min-h-11 items-center gap-2 rounded-md font-label font-bold text-primary transition-all hover:gap-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               >
-                Saber más{" "}
-                <span className="material-symbols-outlined" aria-hidden>
-                  arrow_forward
-                </span>
+                Saber más <ArrowRight className="size-5" aria-hidden />
               </a>
             </div>
           </div>
