@@ -1,12 +1,12 @@
 export function HomeIntro() {
   return (
-    <section className="bg-background px-8 py-24 text-on-surface">
+    <section id="home-intro" className="scroll-mt-28 bg-background px-8 py-24 text-on-surface">
       <div className="mx-auto max-w-7xl">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           <div className="relative lg:col-span-5">
             <div className="relative z-10 aspect-[4/5] overflow-hidden rounded-xl shadow-2xl">
               <img
-                alt="Retrato profesional de Nicolás Betancur"
+                alt="Foto de Nicolás Betancur"
                 className="h-full w-full object-cover"
                 src="/photos/nico.jpeg"
               />

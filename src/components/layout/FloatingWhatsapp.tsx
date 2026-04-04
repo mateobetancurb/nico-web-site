@@ -1,11 +1,25 @@
 import { WHATSAPP_PHONE_E164_DIGITS, WHATSAPP_PREFILL_MESSAGE } from "@/config/contact";
 
+const SELECTED_PACKAGE_KEY = "selected_consulting_package";
+
 function whatsappHref(): string {
   const base = `https://wa.me/${WHATSAPP_PHONE_E164_DIGITS}`;
-  if (!WHATSAPP_PREFILL_MESSAGE.trim()) {
+
+  let message = WHATSAPP_PREFILL_MESSAGE.trim();
+
+  if (typeof window !== "undefined") {
+    const selectedPackage = window.localStorage.getItem(SELECTED_PACKAGE_KEY)?.trim();
+    if (selectedPackage) {
+      const selectionContext = `Contexto: me interesa el paquete ${selectedPackage}.`;
+      message = message ? `${message}\n\n${selectionContext}` : selectionContext;
+    }
+  }
+
+  if (!message) {
     return base;
   }
-  const params = new URLSearchParams({ text: WHATSAPP_PREFILL_MESSAGE });
+
+  const params = new URLSearchParams({ text: message });
   return `${base}?${params.toString()}`;
 }
 
