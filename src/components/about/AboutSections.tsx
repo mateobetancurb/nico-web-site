@@ -2,46 +2,6 @@ export function AboutSections() {
   return (
     <div id="about" className="scroll-mt-28 bg-background text-on-surface">
       <div className="mx-auto max-w-7xl px-8 pt-24 pb-24">
-        <section className="mb-24 lg:mb-32">
-          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
-            <div className="relative lg:col-span-5">
-              <div className="relative z-10 aspect-[4/5] overflow-hidden rounded-xl shadow-2xl">
-                <img
-                  alt="Retrato profesional de Nicolás Betancur"
-                  className="h-full w-full object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcVvHyrg_KgF1Z22NwkFdQOD5FEW0F329ai6G7G3016TI9EZGKqzxPkX5FLNuZhjl1fB50RDtj3ybiJhs7jqka59NJjYqhsip2RPRi-y-4eI4wpMT80dUD8MGVrVzBl4gb9ZG4vVbFbHqjVRXbDMZ2t3TsqitUIfwQuUEZRRM6ycqUSAloj1CTbvkUK2J8vuCj9G7409GoVWEPtBQbssPHi7ah0SWTYPC_YV7V3ZD3_h0JfpNY6eBIG-I7-IWeF7_WKuAqF23eDXc7"
-                />
-              </div>
-              <div className="absolute -bottom-6 -left-6 -z-10 h-48 w-48 rounded-full bg-tertiary-container/40 blur-3xl" />
-            </div>
-            <div className="lg:col-span-7 lg:pl-12">
-              <span className="mb-4 block font-label text-sm tracking-widest text-primary uppercase">
-                Psicólogo organizacional
-              </span>
-              <h2 className="mb-8 font-serif text-5xl leading-tight font-bold tracking-tight text-on-surface lg:text-7xl">
-                Nicolás <br />
-                <span className="text-primary italic">Betancur</span>
-              </h2>
-              <p className="mb-8 max-w-xl text-lg leading-relaxed text-on-surface-variant">
-                Soy psicólogo enfocado en psicología organizacional: ayudo a empresas y equipos a
-                entender mejor lo que pasa entre personas en el trabajo y a actuar con criterio —
-                desde el diagnóstico hasta el seguimiento de los cambios.
-              </p>
-              <div className="flex items-center gap-4 text-primary">
-                <span
-                  className="material-symbols-outlined material-symbols-outlined-filled"
-                  aria-hidden
-                >
-                  verified
-                </span>
-                <span className="font-label font-medium tracking-wide">
-                  Especialización en psicología organizacional
-                </span>
-              </div>
-            </div>
-          </div>
-        </section>
-
         <section className="mb-24 bg-surface-container-low py-24">
           <div className="mx-auto max-w-4xl px-8 text-center">
             <div className="mb-10 flex justify-center">
