@@ -27,7 +27,10 @@ export function HomeIntro() {
               desde el diagnóstico hasta el seguimiento de los cambios.
             </p>
             <div className="flex items-center gap-4 text-primary">
-              <span className="material-symbols-outlined material-symbols-outlined-filled" aria-hidden>
+              <span
+                className="material-symbols-outlined material-symbols-outlined-filled"
+                aria-hidden
+              >
                 verified
               </span>
               <span className="font-label font-medium tracking-wide">
@@ -37,7 +40,9 @@ export function HomeIntro() {
           </div>
         </div>
         <div className="mt-24 space-y-8">
-          <span className="font-label text-sm tracking-widest text-primary uppercase">Cómo trabajo</span>
+          <span className="font-label text-sm tracking-widest text-primary uppercase">
+            Cómo trabajo
+          </span>
           <h3 className="font-headline text-4xl leading-tight font-bold text-primary italic md:text-5xl">
             La organización como sistema de personas.
           </h3>
