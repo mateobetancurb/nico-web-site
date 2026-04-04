@@ -3,7 +3,7 @@ export const navLinkClassName =
 
 export const navLinks = [
   { id: "home", href: "#home", label: "Inicio" },
-  { id: "about", href: "#about", label: "Sobre mí" },
+  { id: "about", href: "#home-intro", label: "Sobre mí" },
   { id: "services", href: "#services", label: "Servicios" },
   { id: "contact", href: "#contact", label: "Contacto" },
 ];
