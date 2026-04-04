@@ -9,7 +9,7 @@ export function AboutSections() {
                 <img
                   alt="Retrato profesional de Nicolás Betancur"
                   className="h-full w-full object-cover"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcVvHyrg_KgF1Z22NwkFdQOD5FEW0F329ai6G7G3016TI9EZGKqzxPkX5FLNuZhjl1fB50RDtj3ybiJhs7jqka59NJjYqhsip2RPRi-y-4eI4wpMT80dUD8MGVrVzBl4gb9ZG4vVbFbHqjVRXbDMZ2t3TsqitUIfwQuUEZRRM6ycqUSAloj1CTbvkUK2J8vuCj9G7409GoVWEPtBQbssPHi7ah0SWTYPC_YV7V3ZD3_h0JfpNY6eBIG-I7-IWeF7_WKuAqF23eDXc7"
+                  src="/photos/nico.jpeg"
                 />
               </div>
               <div className="absolute -bottom-6 -left-6 -z-10 h-48 w-48 rounded-full bg-tertiary-container/40 blur-3xl" />
