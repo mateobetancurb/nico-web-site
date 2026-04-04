@@ -12,12 +12,12 @@ export function SiteNav() {
   return (
     <header className="fixed top-0 z-50 w-full bg-slate-950/80 shadow-sm glass-nav dark:shadow-none">
       <nav
-        className="mx-auto flex max-w-7xl items-center justify-between px-8 py-4"
+        className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 sm:py-4 md:px-8"
         aria-label="Principal"
       >
         <a
           href="#home"
-          className="font-headline text-2xl font-bold italic tracking-tight text-blue-100"
+          className="min-w-0 flex-1 pr-3 font-headline text-xl font-bold italic leading-tight tracking-tight text-blue-100 sm:text-2xl"
           onClick={closeMenu}
         >
           Nicolás Betancur
@@ -29,10 +29,10 @@ export function SiteNav() {
             </a>
           ))}
         </div>
-        <div className="flex items-center gap-3">
+        <div className="shrink-0 flex items-center gap-2 sm:gap-3">
           <a
             href="#contact"
-            className="inline-flex min-h-11 items-center rounded-full bg-primary px-6 py-2 font-label text-sm font-medium text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+            className="inline-flex min-h-10 shrink-0 items-center rounded-full bg-primary px-4 py-2 font-label text-xs font-medium text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-fixed focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 sm:min-h-11 sm:px-6 sm:text-sm"
           >
             Reservar cita
           </a>
@@ -54,7 +54,7 @@ export function SiteNav() {
       </nav>
       <div
         id={mobileMenuId}
-        className={`${isMenuOpen ? "block" : "hidden"} border-t border-white/10 bg-slate-950/95 px-8 py-4 md:hidden`}
+        className={`${isMenuOpen ? "block" : "hidden"} border-t border-white/10 bg-slate-950/95 px-4 py-4 sm:px-6 md:hidden`}
       >
         <ul className="space-y-2">
           {navLinks.map((item) => (
