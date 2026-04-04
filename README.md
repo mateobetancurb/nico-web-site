@@ -10,15 +10,15 @@ Single-page marketing site for **Nicolás Betancur**, an organizational psycholo
 
 ## Technology Stack
 
-| Layer    | Technology                                                                  | Version     |
-| -------- | --------------------------------------------------------------------------- | ----------- |
+| Layer    | Technology                                                                  | Version    |
+| -------- | --------------------------------------------------------------------------- | ---------- |
 | UI       | React, TypeScript                                                           | 19.x, ~5.9 |
-| Build    | Vite                                                                        | 8.x         |
-| Styling  | Tailwind CSS (`@tailwindcss/vite`)                                          | 4.x         |
-| Icons    | Lucide React                                                                | 1.x         |
-| Compiler | React Compiler via `@rolldown/plugin-babel` + `babel-plugin-react-compiler` | —           |
-| Quality  | Oxlint, Oxfmt                                                              | —           |
-| Runtime  | Node.js (LTS recommended), pnpm                                            | ≥ 25, 10    |
+| Build    | Vite                                                                        | 8.x        |
+| Styling  | Tailwind CSS (`@tailwindcss/vite`)                                          | 4.x        |
+| Icons    | Lucide React                                                                | 1.x        |
+| Compiler | React Compiler via `@rolldown/plugin-babel` + `babel-plugin-react-compiler` | —          |
+| Quality  | Oxlint, Oxfmt                                                               | —          |
+| Runtime  | Node.js (LTS recommended), pnpm                                             | ≥ 25, 10   |
 
 Path alias: `@` → `src` (configured in `vite.config.ts`).
 
