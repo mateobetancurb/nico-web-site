@@ -259,6 +259,92 @@ export function ServicesSections() {
           </div>
         </section>
 
+        <section className="mx-auto mt-32 w-full max-w-7xl">
+          <div className="mb-12 text-center">
+            <span className="font-label text-xs font-bold tracking-[0.2em] text-primary uppercase">
+              Precios orientativos
+            </span>
+            <h3 className="mt-4 mb-4 font-headline text-4xl text-on-surface">
+              Paquetes de consultoria
+            </h3>
+            <p className="mx-auto max-w-3xl text-on-surface-variant">
+              Valores de referencia para ayudarte a presupuestar. El alcance final se ajusta por
+              numero de personas, cantidad de sesiones y modalidad (presencial o virtual).
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+            <article className="flex flex-col rounded-xl border border-outline-variant/20 bg-surface-container-lowest p-8">
+              <div className="mb-6">
+                <h4 className="mb-2 font-headline text-2xl text-on-surface">Intro</h4>
+                <p className="font-label text-sm tracking-widest text-primary uppercase">
+                  Desde COP $450.000
+                </p>
+              </div>
+              <ul className="mb-8 space-y-3 text-sm text-on-surface-variant">
+                <li>1 sesion de diagnostico breve con lider o RR. HH.</li>
+                <li>1 sesion de trabajo de hasta 2 horas</li>
+                <li>Recomendaciones priorizadas por escrito</li>
+              </ul>
+              <a
+                href="#contact"
+                className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-label font-bold text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Solicitar propuesta económica
+              </a>
+            </article>
+
+            <article className="flex flex-col rounded-xl border-2 border-primary/30 bg-surface-container p-8 shadow-sm">
+              <div className="mb-6">
+                <h4 className="mb-2 font-headline text-2xl text-on-surface">Team</h4>
+                <p className="font-label text-sm tracking-widest text-primary uppercase">
+                  Desde COP $1.200.000
+                </p>
+              </div>
+              <ul className="mb-8 space-y-3 text-sm text-on-surface-variant">
+                <li>Diagnostico inicial con entrevistas clave</li>
+                <li>2 a 3 sesiones para equipo o mandos intermedios</li>
+                <li>Plan de seguimiento con indicadores simples</li>
+              </ul>
+              <a
+                href="#contact"
+                className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-label font-bold text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Solicitar propuesta económica
+              </a>
+            </article>
+
+            <article className="flex flex-col rounded-xl border border-outline-variant/20 bg-surface-container-lowest p-8">
+              <div className="mb-6">
+                <h4 className="mb-2 font-headline text-2xl text-on-surface">Executive</h4>
+                <p className="font-label text-sm tracking-widest text-primary uppercase">
+                  Desde COP $2.400.000
+                </p>
+              </div>
+              <ul className="mb-8 space-y-3 text-sm text-on-surface-variant">
+                <li>Acompanamiento directivo y sesiones 1:1</li>
+                <li>Talleres estrategicos para lideres</li>
+                <li>Ruta de intervencion trimestral con retroalimentacion</li>
+              </ul>
+              <a
+                href="#contact"
+                className="mt-auto inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-3 font-label font-bold text-on-primary transition-opacity hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              >
+                Solicitar propuesta económica
+              </a>
+            </article>
+          </div>
+
+          <div className="mt-8 rounded-xl bg-surface-container-low p-6">
+            <h4 className="mb-3 font-headline text-xl text-on-surface">Que puede cambiar el precio</h4>
+            <ul className="grid grid-cols-1 gap-2 text-sm text-on-surface-variant md:grid-cols-3">
+              <li>Tamano del equipo participante</li>
+              <li>Numero de sesiones y profundidad del alcance</li>
+              <li>Modalidad de trabajo y desplazamientos</li>
+            </ul>
+          </div>
+        </section>
+
         <section className="mx-auto mt-40 w-full max-w-7xl text-center">
           <div className="relative overflow-hidden rounded-xl bg-tertiary-container p-16">
             <div className="relative z-10">

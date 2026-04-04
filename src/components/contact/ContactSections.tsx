@@ -17,6 +17,10 @@ export function ContactSections() {
               psicológico-organizacional, escríbeme. También atiendo consultas de colegas que buscan
               orientación sobre intervención en el trabajo.
             </p>
+            <p className="mt-4 max-w-2xl text-sm text-on-surface-variant">
+              ¿Necesitas una propuesta personalizada? Comparte tamano de equipo, objetivos y tiempos
+              esperados para prepararla a medida.
+            </p>
           </div>
         </section>
 
